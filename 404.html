@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | School Admin</title>
+  <meta name="description" content="The page you are looking for is not part of this school management template.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230f766e%22/%3E%3Cpath d=%22M32 14 8 25l24 11 24-11z%22 fill=%22%23fef3c7%22/%3E%3C/svg%3E">
+  <!-- This page is self-contained (inline styles and art) because hosts such as
+       GitHub Pages serve it for any missing URL, including nested paths where
+       relative links to assets/ would break. -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('rgs-theme'); } catch (error) { /* storage blocked */ }
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f3f6f5;
+      --surface: #ffffff;
+      --border: #dbe3e0;
+      --text: #13201d;
+      --muted: #4f5f5b;
+      --primary: #0f766e;
+      --primary-hover: #0b5e57;
+      --primary-text: #0b6a62;
+      --on-primary: #ffffff;
+      --paper: #fffdf5;
+      --line: #c7d8f0;
+      --ink: #b42318;
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b1211;
+      --surface: #121b1a;
+      --border: #243634;
+      --text: #e5efec;
+      --muted: #a3b7b2;
+      --primary: #2dd4bf;
+      --primary-hover: #5eead4;
+      --primary-text: #5eead4;
+      --on-primary: #032420;
+      --paper: #172322;
+      --line: #2b4a5c;
+      --ink: #f87171;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    main {
+      display: grid;
+      flex: 1;
+      place-items: center;
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    .sheet {
+      position: relative;
+      width: min(300px, 80vw);
+      margin: 0 auto 28px;
+      padding: 22px 20px 18px 44px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--paper) repeating-linear-gradient(transparent 0 27px, var(--line) 27px 28px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      text-align: left;
+      transform: rotate(-2deg);
+    }
+
+    .sheet::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 30px;
+      width: 2px;
+      background: var(--ink);
+      opacity: 0.5;
+    }
+
+    .sheet p {
+      margin: 0;
+      font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+      font-size: 0.875rem;
+      line-height: 28px;
+    }
+
+    .grade {
+      position: absolute;
+      top: 10px;
+      right: 14px;
+      color: var(--ink);
+      font-size: 3.25rem;
+      font-weight: 800;
+      line-height: 1;
+      transform: rotate(-8deg);
+    }
+
+    .code {
+      margin: 0;
+      color: var(--primary-text);
+      font-size: clamp(3.5rem, 16vw, 6rem);
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    h1 {
+      margin: 8px 0;
+      font-size: 1.5rem;
+    }
+
+    .lead {
+      max-width: 460px;
+      margin: 0 auto 22px;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 9px 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .button.primary {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .button.primary:hover {
+      background: var(--primary-hover);
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 18px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      color: var(--primary-text);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    footer {
+      padding: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.875rem;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <main id="main">
+    <div>
+      <div class="sheet" aria-hidden="true">
+        <span class="grade">F</span>
+        <p>Name: Page</p>
+        <p>Roll no: 404</p>
+        <p>Present: No</p>
+        <p>Remarks: Not found</p>
+      </div>
+      <p class="code">404</p>
+      <h1>This page is absent today</h1>
+      <p class="lead">We could not find the page you asked for. It may have moved, or the link may be wrong. Try one of these instead.</p>
+      <div class="actions">
+        <a class="button primary" href="index.html" data-root-link>Back to the dashboard</a>
+        <button type="button" class="button" id="go-back">Go back</button>
+      </div>
+      <nav aria-label="Popular pages">
+        <ul>
+          <li><a href="students.html" data-root-link>Students</a></li>
+          <li><a href="attendance.html" data-root-link>Attendance</a></li>
+          <li><a href="fees.html" data-root-link>Fee vouchers</a></li>
+          <li><a href="results.html" data-root-link>Exam results</a></li>
+          <li><a href="timetable.html" data-root-link>Timetable</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+  <footer>
+    <p>Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a> &middot; <a href="https://github.com/asimcreative/school-management-ui-template">Source on GitHub</a></p>
+  </footer>
+  <script>
+    (function () {
+      // This page can be served for a nested missing URL, where relative links
+      // break. On a GitHub Pages project site the app lives under /<repo>/, and
+      // the local preview server serves it from /. Other hosts keep the
+      // relative links; change root below if you deploy to a subfolder.
+      var host = location.hostname;
+      var root = null;
+      if (/\.github\.io$/.test(host)) {
+        var first = location.pathname.split('/')[1];
+        root = first && first !== '404.html' ? '/' + first + '/' : '/';
+      } else if (host === 'localhost' || host === '127.0.0.1') {
+        root = '/';
+      }
+      if (root) {
+        document.querySelectorAll('[data-root-link]').forEach(function (link) {
+          link.href = root + link.getAttribute('href');
+        });
+      }
+      var back = document.getElementById('go-back');
+      if (history.length < 2) back.hidden = true;
+      back.addEventListener('click', function () { history.back(); });
+    })();
+  </script>
+</body>
+</html>
