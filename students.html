@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Students list: search, filter and sort | School Admin</title>
+  <meta name="description" content="Student list for a school management system with search, class, gender, status and fee filters, sortable columns, pagination and CSV download.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Muhammad Asim Saleem">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://asimcreative.github.io/school-management-ui-template/students.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/print.css">
+  <script src="assets/js/theme-init.js"></script>
+  <script type="module" src="assets/js/pages/students.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="brand">
+        <a class="brand-link" href="index.html">
+          <img src="assets/img/favicon.svg" alt="" width="36" height="36">
+          <span><strong>Roshan Grammar</strong><small>School admin</small></span>
+        </a>
+        <button type="button" class="icon-button sidebar-close" data-action="close-nav" aria-label="Close menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-x"></use></svg></button>
+      </div>
+      <nav class="nav" aria-label="Main">
+        <p class="nav-heading" id="nav-overview">Overview</p>
+        <ul class="nav-list" aria-labelledby="nav-overview">
+            <li><a href="index.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-home"></use></svg><span>Dashboard</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-students">Students</p>
+        <ul class="nav-list" aria-labelledby="nav-students">
+            <li><a href="students.html" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-users"></use></svg><span>Students</span></a></li>
+            <li><a href="attendance.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-calendar"></use></svg><span>Attendance</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-finance">Finance</p>
+        <ul class="nav-list" aria-labelledby="nav-finance">
+            <li><a href="fees.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-receipt"></use></svg><span>Fee vouchers</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-academics">Academics</p>
+        <ul class="nav-list" aria-labelledby="nav-academics">
+            <li><a href="results.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-award"></use></svg><span>Exam results</span></a></li>
+            <li><a href="timetable.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-clock"></use></svg><span>Timetable</span></a></li>
+            <li><a href="teachers.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-briefcase"></use></svg><span>Teachers</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-pages">Pages</p>
+        <ul class="nav-list" aria-labelledby="nav-pages">
+            <li><a href="404.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-alert"></use></svg><span>Error 404</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-card">
+        <p><strong>Session 2026-27</strong></p>
+        <p>Free school management UI template in plain HTML, CSS and JavaScript.</p>
+        <p><a href="https://github.com/asimcreative/school-management-ui-template">Get the source</a></p>
+      </div>
+    </aside>
+    <div class="backdrop" data-action="close-nav"></div>
+    <div class="main-col">
+      <header class="topbar">
+        <button type="button" class="icon-button menu-button" data-action="open-nav" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg></button>
+        <form class="top-search" action="students.html" role="search">
+          <label class="visually-hidden" for="top-search">Search students</label>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-search"></use></svg>
+          <input id="top-search" name="q" type="search" placeholder="Search students by name or admission no" autocomplete="off">
+          <button type="submit" class="visually-hidden">Search</button>
+        </form>
+        <div class="topbar-end">
+          <button type="button" class="icon-button theme-toggle" data-action="toggle-theme" aria-pressed="false" aria-label="Dark theme"><svg class="icon i-sun" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-sun"></use></svg><svg class="icon i-moon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg></button>
+          <div class="top-user">
+            <span class="avatar" aria-hidden="true">AA</span>
+            <span class="top-user-text"><strong>Adeel Ahmed</strong><small>Admin office</small></span>
+          </div>
+        </div>
+      </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="page-header">
+          <div>
+            <h1>Students</h1>
+            <p id="students-subtitle">All students on the school roll</p>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn" id="export-csv">Download CSV</button>
+          </div>
+        </div>
+
+        <section class="card card-flush" aria-labelledby="students-table-title">
+          <h2 class="visually-hidden" id="students-table-title">Student list</h2>
+          <form class="card-body toolbar" id="student-filters" role="search">
+            <div class="field field-wide">
+              <label for="f-q">Search</label>
+              <input class="input" id="f-q" name="q" type="search" placeholder="Name, father name or admission no" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="f-class">Class</label>
+              <select class="select" id="f-class" name="class">
+                <option value="" data-static>All classes</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-gender">Gender</label>
+              <select class="select" id="f-gender" name="gender">
+                <option value="">All</option>
+                <option value="Male">Boys</option>
+                <option value="Female">Girls</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-status">Status</label>
+              <select class="select" id="f-status" name="status">
+                <option value="active">Active</option>
+                <option value="left">Left school</option>
+                <option value="all">All</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-fee">December fee</label>
+              <select class="select" id="f-fee" name="fee">
+                <option value="">Any</option>
+                <option value="paid">Paid</option>
+                <option value="unpaid">Due</option>
+                <option value="overdue">Overdue</option>
+              </select>
+            </div>
+            <button type="submit" class="visually-hidden">Apply filters</button>
+          </form>
+          <div class="table-wrap">
+            <table class="table" id="students-table">
+              <caption class="visually-hidden">Students, sortable by column</caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-sort="name"><button type="button" class="sort-button">Student</button></th>
+                  <th scope="col" data-sort="classOrder"><button type="button" class="sort-button">Class</button></th>
+                  <th scope="col" data-sort="rollNo" class="num"><button type="button" class="sort-button">Roll</button></th>
+                  <th scope="col" data-sort="fatherName"><button type="button" class="sort-button">Father name</button></th>
+                  <th scope="col">Guardian phone</th>
+                  <th scope="col" data-sort="feeStatus"><button type="button" class="sort-button">Fee</button></th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody id="students-body"></tbody>
+            </table>
+          </div>
+          <div class="table-footer">
+            <p id="students-count" aria-live="polite">Loading students</p>
+            <div class="field field-inline">
+              <label for="per-page">Rows</label>
+              <select class="select select-sm" id="per-page">
+                <option value="10">10</option>
+                <option value="25">25</option>
+                <option value="50">50</option>
+              </select>
+            </div>
+            <nav class="pagination" id="students-pages" aria-label="Student list pages"></nav>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <p>&copy; <span data-year>2026</span> Roshan Grammar School demo. All names and figures are fictional.</p>
+        <p>Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a> &middot; <a href="https://github.com/asimcreative/school-management-ui-template">Source on GitHub</a></p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
