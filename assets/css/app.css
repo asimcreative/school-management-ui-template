@@ -1943,3 +1943,20 @@ textarea {
 #report-remark {
   margin-bottom: 10px;
 }
+
+.results-count {
+  margin-bottom: 12px;
+  font-size: 0.875rem;
+}
+
+.lesson-static {
+  cursor: default;
+}
+
+.lesson-static:hover {
+  background: var(--surface);
+}
+
+.small {
+  font-size: 0.8125rem;
+}
