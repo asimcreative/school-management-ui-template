@@ -772,7 +772,8 @@ textarea {
 
 .kpi-value {
   margin: 2px 0;
-  font-size: 1.5rem;
+  font-size: clamp(1.2rem, 1.7vw, 1.5rem);
+  white-space: nowrap;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   line-height: 1.2;
@@ -1881,4 +1882,30 @@ textarea {
 .register .name-col small {
   margin-right: 6px;
   color: var(--text-muted);
+}
+
+.policy-note {
+  padding-top: 0;
+  font-size: 0.8125rem;
+}
+
+.print-tip {
+  margin-bottom: 12px;
+  font-size: 0.8125rem;
+}
+
+.row-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+  white-space: nowrap;
+}
+
+.person.compact {
+  min-width: 160px;
+}
+
+.table-tight th,
+.table-tight td {
+  padding: 9px 10px;
 }
