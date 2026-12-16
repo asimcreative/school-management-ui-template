@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School Management System UI Template: free HTML admin dashboard</title>
+  <meta name="description" content="Free school management system UI template in plain HTML, CSS and JavaScript: dashboard, students, attendance, PKR fee vouchers with bank challan, report cards, timetable and teachers.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Muhammad Asim Saleem">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://asimcreative.github.io/school-management-ui-template/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Roshan School Admin">
+  <meta property="og:title" content="School Management System UI Template: free HTML admin dashboard">
+  <meta property="og:description" content="Free school admin template: students, attendance register, PKR fee vouchers with bank challan, report cards, timetable clash checks and teachers. Plain HTML, CSS and JS.">
+  <meta property="og:url" content="https://asimcreative.github.io/school-management-ui-template/">
+  <meta property="og:image" content="https://asimcreative.github.io/school-management-ui-template/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="School admin dashboard with student, attendance and fee collection figures">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/print.css">
+  <script src="assets/js/theme-init.js"></script>
+  <script type="module" src="assets/js/pages/dashboard.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="brand">
+        <a class="brand-link" href="index.html">
+          <img src="assets/img/favicon.svg" alt="" width="36" height="36">
+          <span><strong>Roshan Grammar</strong><small>School admin</small></span>
+        </a>
+        <button type="button" class="icon-button sidebar-close" data-action="close-nav" aria-label="Close menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-x"></use></svg></button>
+      </div>
+      <nav class="nav" aria-label="Main">
+        <p class="nav-heading" id="nav-overview">Overview</p>
+        <ul class="nav-list" aria-labelledby="nav-overview">
+            <li><a href="index.html" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-home"></use></svg><span>Dashboard</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-students">Students</p>
+        <ul class="nav-list" aria-labelledby="nav-students">
+            <li><a href="students.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-users"></use></svg><span>Students</span></a></li>
+            <li><a href="attendance.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-calendar"></use></svg><span>Attendance</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-finance">Finance</p>
+        <ul class="nav-list" aria-labelledby="nav-finance">
+            <li><a href="fees.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-receipt"></use></svg><span>Fee vouchers</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-academics">Academics</p>
+        <ul class="nav-list" aria-labelledby="nav-academics">
+            <li><a href="results.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-award"></use></svg><span>Exam results</span></a></li>
+            <li><a href="timetable.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-clock"></use></svg><span>Timetable</span></a></li>
+            <li><a href="teachers.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-briefcase"></use></svg><span>Teachers</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-pages">Pages</p>
+        <ul class="nav-list" aria-labelledby="nav-pages">
+            <li><a href="404.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-alert"></use></svg><span>Error 404</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-card">
+        <p><strong>Session 2026-27</strong></p>
+        <p>Free school management UI template in plain HTML, CSS and JavaScript.</p>
+        <p><a href="https://github.com/asimcreative/school-management-ui-template">Get the source</a></p>
+      </div>
+    </aside>
+    <div class="backdrop" data-action="close-nav"></div>
+    <div class="main-col">
+      <header class="topbar">
+        <button type="button" class="icon-button menu-button" data-action="open-nav" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg></button>
+        <form class="top-search" action="students.html" role="search">
+          <label class="visually-hidden" for="top-search">Search students</label>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-search"></use></svg>
+          <input id="top-search" name="q" type="search" placeholder="Search students by name or admission no" autocomplete="off">
+          <button type="submit" class="visually-hidden">Search</button>
+        </form>
+        <div class="topbar-end">
+          <button type="button" class="icon-button theme-toggle" data-action="toggle-theme" aria-pressed="false" aria-label="Dark theme"><svg class="icon i-sun" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-sun"></use></svg><svg class="icon i-moon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg></button>
+          <div class="top-user">
+            <span class="avatar" aria-hidden="true">AA</span>
+            <span class="top-user-text"><strong>Adeel Ahmed</strong><small>Admin office</small></span>
+          </div>
+        </div>
+      </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="page-header">
+          <div>
+            <h1>Dashboard</h1>
+            <p id="dash-subtitle">School overview</p>
+          </div>
+          <div class="actions">
+            <a class="btn" href="attendance.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-calendar"></use></svg>Mark attendance</a>
+            <a class="btn btn-primary" href="fees.html?status=overdue&amp;month=all"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-receipt"></use></svg>Overdue fees</a>
+          </div>
+        </div>
+
+        <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+        <div class="grid grid-main">
+          <section class="card" aria-labelledby="fee-chart-title">
+            <div class="card-header">
+              <div>
+                <h2 id="fee-chart-title">Fee collection</h2>
+                <p>Billed and collected per month, last six months</p>
+              </div>
+              <p class="legend"><span class="swatch-billed">Billed</span><span class="swatch-collected">Collected</span></p>
+            </div>
+            <div id="fee-chart"></div>
+            <details class="details-toggle">
+              <summary>Show as a table</summary>
+              <div class="table-wrap">
+                <table class="table">
+                  <caption class="visually-hidden">Fee collection per month</caption>
+                  <thead><tr><th scope="col">Month</th><th scope="col" class="num">Billed</th><th scope="col" class="num">Collected</th><th scope="col" class="num">Rate</th></tr></thead>
+                  <tbody id="fee-table"></tbody>
+                </table>
+              </div>
+            </details>
+          </section>
+
+          <section class="card" aria-labelledby="att-title">
+            <div class="card-header">
+              <div>
+                <h2 id="att-title">Attendance today</h2>
+                <p id="att-date">Today</p>
+              </div>
+              <a class="btn btn-sm" href="attendance.html">Open register</a>
+            </div>
+            <div class="donut-wrap">
+              <div class="donut" id="att-donut" role="img" aria-label="Attendance today"></div>
+              <ul class="stack" id="att-legend"></ul>
+            </div>
+            <h3 class="muted card-subheading">Lowest attendance this month</h3>
+            <ul class="list-rows" id="att-low"></ul>
+          </section>
+        </div>
+
+        <div class="grid grid-main section-gap">
+          <section class="card card-flush" aria-labelledby="strength-title">
+            <div class="card-header">
+              <div>
+                <h2 id="strength-title">Class strength</h2>
+                <p>Students on roll and attendance today</p>
+              </div>
+              <a class="btn btn-sm" href="students.html">All students</a>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <caption class="visually-hidden">Students per class and section</caption>
+                <thead>
+                  <tr><th scope="col">Class</th><th scope="col">Class teacher</th><th scope="col" class="num">Boys</th><th scope="col" class="num">Girls</th><th scope="col" class="num">Total</th><th scope="col" class="num">Present today</th></tr>
+                </thead>
+                <tbody id="strength-body"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="events-title">
+            <div class="card-header">
+              <h2 id="events-title">Upcoming events</h2>
+            </div>
+            <ul class="list-rows" id="events"></ul>
+          </section>
+        </div>
+      </main>
+      <footer class="site-footer">
+        <p>&copy; <span data-year>2026</span> Roshan Grammar School demo. All names and figures are fictional.</p>
+        <p>Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a> &middot; <a href="https://github.com/asimcreative/school-management-ui-template">Source on GitHub</a></p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

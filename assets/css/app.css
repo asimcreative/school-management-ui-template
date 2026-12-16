@@ -340,7 +340,7 @@ textarea {
   color: var(--sidebar-accent);
 }
 
-.sidebar-close {
+.sidebar .sidebar-close {
   display: none;
   color: var(--sidebar-strong);
 }
@@ -379,7 +379,7 @@ textarea {
     background: rgba(4, 12, 11, 0.55);
   }
 
-  .sidebar-close {
+  .sidebar .sidebar-close {
     display: inline-flex;
   }
 
@@ -404,12 +404,12 @@ textarea {
   backdrop-filter: blur(8px);
 }
 
-.menu-button {
+.topbar .menu-button {
   display: none;
 }
 
 @media (max-width: 1023px) {
-  .menu-button {
+  .topbar .menu-button {
     display: inline-flex;
   }
 }
@@ -1772,4 +1772,35 @@ textarea {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+/* Small additions ----------------------------------------------------------- */
+
+.section-gap {
+  margin-top: 16px;
+}
+
+.card-subheading {
+  margin: 18px 0 4px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.swatch-billed {
+  --swatch: var(--chart-muted);
+}
+
+.swatch-collected {
+  --swatch: var(--chart-1);
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--swatch);
 }
