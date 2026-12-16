@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## 1.0.0 - 2026-12-16
+
+### Added
+
+- App shell: sidebar that becomes a drawer on small screens, top search for students, light and dark themes with no flash on load, skip link and print styles.
+- Dashboard (`index.html`): KPI cards, six month fee collection chart with a table view, attendance today, lowest attendance classes, class strength and upcoming events.
+- Students (`students.html`) with search, filters, sorting, pagination and CSV download, and student profiles (`student.html`).
+- Attendance register (`attendance.html`) with P, A, L and LV marks, keyboard navigation, totals, daily percentages and the 75% rule, saved in the browser.
+- Fee vouchers in PKR (`fees.html`) with discounts, late fees, totals and a "mark as paid" dialog, plus a printable three-copy bank challan (`challan.html`) with the amount in words.
+- Exam result sheets (`results.html`) with A1 to F grades, pass or fail and class positions, and printable report cards (`report-card.html`).
+- Timetable (`timetable.html`) by class or teacher with lesson editing and teacher clash detection, and a teachers directory (`teachers.html`).
+- Self-contained `404.html`.
+- Pure modules in `assets/js/lib/` (`format`, `table`, `fees`, `grades`, `attendance`, `timetable`, `chart`) with `node:test` unit tests.
+- `npm test`: html-validate on every page plus site checks for links, external requests, meta tags, labels, the shared sidebar and demo data.
+- `npm start`: zero-dependency local preview server.
