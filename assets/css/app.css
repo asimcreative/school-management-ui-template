@@ -612,6 +612,7 @@ textarea {
   font-weight: 600;
   line-height: 1.2;
   text-decoration: none;
+  white-space: nowrap;
   cursor: pointer;
   transition: background var(--duration) var(--ease), border-color var(--duration) var(--ease);
 }
@@ -1908,4 +1909,37 @@ textarea {
 .table-tight th,
 .table-tight td {
   padding: 9px 10px;
+}
+
+.toolbar-card {
+  margin-bottom: 16px;
+  padding-bottom: 2px;
+}
+
+.report-exam {
+  margin-left: auto;
+  text-align: right;
+}
+
+.report-exam strong {
+  font-size: 1.125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.report-student {
+  margin: 16px 0;
+}
+
+.grade-chip {
+  font-weight: 800;
+}
+
+.sheet-fail {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+#report-remark {
+  margin-bottom: 10px;
 }
