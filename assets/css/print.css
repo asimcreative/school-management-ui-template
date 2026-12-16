@@ -1,0 +1,115 @@
+/* Print styles: fee challans print as three copies on one landscape A4 page,
+   report cards and lists print on a white page without the app shell. */
+
+@media print {
+  :root,
+  :root[data-theme="dark"] {
+    color-scheme: light;
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f2f4f3;
+    --surface-3: #e6eae8;
+    --border: #9aa5a2;
+    --border-strong: #5f6b68;
+    --text: #000000;
+    --text-muted: #333333;
+    --primary: #0f766e;
+    --primary-text: #0b5e57;
+    --primary-soft: #eef6f4;
+    --success: #166534;
+    --success-soft: #ffffff;
+    --warning: #8a4b05;
+    --warning-soft: #ffffff;
+    --danger: #b42318;
+    --danger-soft: #ffffff;
+    --info: #175c8f;
+    --info-soft: #ffffff;
+  }
+
+  body {
+    background: #ffffff;
+    font-size: 10pt;
+  }
+
+  .sidebar,
+  .backdrop,
+  .topbar,
+  .site-footer,
+  .skip-link,
+  .no-print,
+  .toast-region {
+    display: none !important;
+  }
+
+  .main-col {
+    margin: 0;
+  }
+
+  .content {
+    max-width: none;
+    padding: 0;
+  }
+
+  .card {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .table-wrap {
+    overflow: visible;
+  }
+
+  .challan-sheet {
+    grid-template-columns: repeat(3, 1fr);
+    border: 0;
+    border-radius: 0;
+  }
+
+  .challan {
+    padding: 0 6mm;
+    border-right: 1px dashed #5f6b68;
+    border-bottom: 0;
+    font-size: 8pt;
+    break-inside: avoid;
+  }
+
+  .challan:first-child {
+    padding-left: 0;
+  }
+
+  .challan:last-child {
+    padding-right: 0;
+    border-right: 0;
+  }
+
+  .report-card {
+    max-width: none;
+  }
+
+  .report-card .table th,
+  .report-card .table td {
+    padding: 5px 8px;
+  }
+
+  .page-header {
+    margin-bottom: 8px;
+  }
+}
+
+@page {
+  margin: 10mm;
+}
+
+@page challan {
+  size: A4 landscape;
+}
+
+.challan-page .content {
+  page: challan;
+}
