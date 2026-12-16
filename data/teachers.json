@@ -1,0 +1,412 @@
+[
+  {
+    "id": "T-01",
+    "name": "Ms. Sadia Parveen",
+    "gender": "F",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "General Knowledge"
+    ],
+    "qualification": "B.Ed, Montessori Diploma",
+    "phone": "0300 0000000",
+    "email": "sadia.parveen@example.com",
+    "joined": "2012-02-01",
+    "classTeacherOf": "NUR-A",
+    "status": "active"
+  },
+  {
+    "id": "T-02",
+    "name": "Ms. Rubina Kausar",
+    "gender": "F",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "General Knowledge"
+    ],
+    "qualification": "BA, Montessori Diploma",
+    "phone": "0301 0000000",
+    "email": "rubina.kausar@example.com",
+    "joined": "2018-06-01",
+    "classTeacherOf": "PREP-A",
+    "status": "active"
+  },
+  {
+    "id": "T-03",
+    "name": "Ms. Nadia Hameed",
+    "gender": "F",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "Science",
+      "Social Studies"
+    ],
+    "qualification": "B.Ed",
+    "phone": "0312 0000000",
+    "email": "nadia.hameed@example.com",
+    "joined": "2015-09-01",
+    "classTeacherOf": "1-A",
+    "status": "active"
+  },
+  {
+    "id": "T-04",
+    "name": "Ms. Saima Tariq",
+    "gender": "F",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "Science",
+      "Social Studies"
+    ],
+    "qualification": "M.Ed",
+    "phone": "0321 0000000",
+    "email": "saima.tariq@example.com",
+    "joined": "2012-01-01",
+    "classTeacherOf": "2-A",
+    "status": "active"
+  },
+  {
+    "id": "T-05",
+    "name": "Ms. Hina Aslam",
+    "gender": "F",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "Science",
+      "Social Studies"
+    ],
+    "qualification": "BS Education",
+    "phone": "0333 0000000",
+    "email": "hina.aslam@example.com",
+    "joined": "2025-08-01",
+    "classTeacherOf": "3-A",
+    "status": "active"
+  },
+  {
+    "id": "T-06",
+    "name": "Ms. Fozia Rehman",
+    "gender": "F",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "Science",
+      "Social Studies"
+    ],
+    "qualification": "M.Ed",
+    "phone": "0345 0000000",
+    "email": "fozia.rehman@example.com",
+    "joined": "2013-02-01",
+    "classTeacherOf": "4-A",
+    "status": "active"
+  },
+  {
+    "id": "T-07",
+    "name": "Mr. Kashif Mehmood",
+    "gender": "M",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "Science",
+      "Social Studies"
+    ],
+    "qualification": "B.Ed",
+    "phone": "0313 0000000",
+    "email": "kashif.mehmood@example.com",
+    "joined": "2018-11-01",
+    "classTeacherOf": "5-A",
+    "status": "active"
+  },
+  {
+    "id": "T-08",
+    "name": "Ms. Amna Yousuf",
+    "gender": "F",
+    "subjects": [
+      "English",
+      "Urdu",
+      "Mathematics",
+      "Science",
+      "Social Studies"
+    ],
+    "qualification": "MA Education",
+    "phone": "0302 0000000",
+    "email": "amna.yousuf@example.com",
+    "joined": "2021-02-01",
+    "classTeacherOf": "5-B",
+    "status": "active"
+  },
+  {
+    "id": "T-09",
+    "name": "Ms. Farah Naz",
+    "gender": "F",
+    "subjects": [
+      "English"
+    ],
+    "qualification": "MA English",
+    "phone": "0300 0000000",
+    "email": "farah.naz@example.com",
+    "joined": "2016-06-01",
+    "classTeacherOf": "6-A",
+    "status": "active"
+  },
+  {
+    "id": "T-10",
+    "name": "Mr. Usman Ghani",
+    "gender": "M",
+    "subjects": [
+      "English"
+    ],
+    "qualification": "MA English Literature",
+    "phone": "0301 0000000",
+    "email": "usman.ghani@example.com",
+    "joined": "2021-03-01",
+    "classTeacherOf": "8-B",
+    "status": "active"
+  },
+  {
+    "id": "T-11",
+    "name": "Ms. Mehwish Anwar",
+    "gender": "F",
+    "subjects": [
+      "English"
+    ],
+    "qualification": "BS English, B.Ed",
+    "phone": "0312 0000000",
+    "email": "mehwish.anwar@example.com",
+    "joined": "2014-01-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-12",
+    "name": "Mr. Abdul Qadir Siddiqui",
+    "gender": "M",
+    "subjects": [
+      "Urdu"
+    ],
+    "qualification": "MA Urdu",
+    "phone": "0321 0000000",
+    "email": "abdul.qadir@example.com",
+    "joined": "2024-06-01",
+    "classTeacherOf": "6-B",
+    "status": "active"
+  },
+  {
+    "id": "T-13",
+    "name": "Ms. Shazia Bano",
+    "gender": "F",
+    "subjects": [
+      "Urdu"
+    ],
+    "qualification": "MA Urdu, B.Ed",
+    "phone": "0333 0000000",
+    "email": "shazia.bano@example.com",
+    "joined": "2016-03-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-14",
+    "name": "Mr. Imran Haider",
+    "gender": "M",
+    "subjects": [
+      "Mathematics"
+    ],
+    "qualification": "MSc Mathematics",
+    "phone": "0345 0000000",
+    "email": "imran.haider@example.com",
+    "joined": "2019-02-01",
+    "classTeacherOf": "7-A",
+    "status": "active"
+  },
+  {
+    "id": "T-15",
+    "name": "Ms. Sana Javed",
+    "gender": "F",
+    "subjects": [
+      "Mathematics"
+    ],
+    "qualification": "BS Mathematics",
+    "phone": "0313 0000000",
+    "email": "sana.javed@example.com",
+    "joined": "2025-07-01",
+    "classTeacherOf": "9-A",
+    "status": "active"
+  },
+  {
+    "id": "T-16",
+    "name": "Mr. Waqas Ahmed Awan",
+    "gender": "M",
+    "subjects": [
+      "Mathematics"
+    ],
+    "qualification": "MSc Applied Mathematics",
+    "phone": "0302 0000000",
+    "email": "waqas.ahmed@example.com",
+    "joined": "2019-08-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-17",
+    "name": "Ms. Rabia Shahid",
+    "gender": "F",
+    "subjects": [
+      "Science"
+    ],
+    "qualification": "MSc Chemistry",
+    "phone": "0300 0000000",
+    "email": "rabia.shahid@example.com",
+    "joined": "2018-04-01",
+    "classTeacherOf": "7-B",
+    "status": "active"
+  },
+  {
+    "id": "T-18",
+    "name": "Mr. Faisal Iqbal",
+    "gender": "M",
+    "subjects": [
+      "Science"
+    ],
+    "qualification": "BS Physics",
+    "phone": "0301 0000000",
+    "email": "faisal.iqbal@example.com",
+    "joined": "2025-06-01",
+    "classTeacherOf": "8-A",
+    "status": "active"
+  },
+  {
+    "id": "T-19",
+    "name": "Mr. Tariq Mahmood Baig",
+    "gender": "M",
+    "subjects": [
+      "Physics"
+    ],
+    "qualification": "MPhil Physics",
+    "phone": "0312 0000000",
+    "email": "tariq.mahmood@example.com",
+    "joined": "2021-01-01",
+    "classTeacherOf": "9-B",
+    "status": "active"
+  },
+  {
+    "id": "T-20",
+    "name": "Ms. Uzma Farooqui",
+    "gender": "F",
+    "subjects": [
+      "Chemistry"
+    ],
+    "qualification": "MSc Chemistry",
+    "phone": "0321 0000000",
+    "email": "uzma.farooqui@example.com",
+    "joined": "2014-03-01",
+    "classTeacherOf": "10-A",
+    "status": "active"
+  },
+  {
+    "id": "T-21",
+    "name": "Dr. Naila Zaidi",
+    "gender": "F",
+    "subjects": [
+      "Biology"
+    ],
+    "qualification": "MSc Zoology",
+    "phone": "0333 0000000",
+    "email": "naila.zaidi@example.com",
+    "joined": "2024-08-01",
+    "classTeacherOf": "10-B",
+    "status": "active"
+  },
+  {
+    "id": "T-22",
+    "name": "Mr. Javed Iqbal Memon",
+    "gender": "M",
+    "subjects": [
+      "Social Studies",
+      "Pakistan Studies"
+    ],
+    "qualification": "MA History",
+    "phone": "0345 0000000",
+    "email": "javed.iqbal@example.com",
+    "joined": "2017-10-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-23",
+    "name": "Mr. Qari Hafiz Ahmed",
+    "gender": "M",
+    "subjects": [
+      "Islamiyat",
+      "Arabic"
+    ],
+    "qualification": "MA Islamic Studies",
+    "phone": "0313 0000000",
+    "email": "ahmed@example.com",
+    "joined": "2016-03-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-24",
+    "name": "Ms. Aisha Siddiqa",
+    "gender": "F",
+    "subjects": [
+      "Islamiyat"
+    ],
+    "qualification": "MA Islamic Studies",
+    "phone": "0302 0000000",
+    "email": "aisha.siddiqa@example.com",
+    "joined": "2018-02-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-25",
+    "name": "Mr. Bilal Hassan",
+    "gender": "M",
+    "subjects": [
+      "Computer"
+    ],
+    "qualification": "BS Computer Science",
+    "phone": "0300 0000000",
+    "email": "bilal.hassan@example.com",
+    "joined": "2023-11-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-26",
+    "name": "Ms. Mariam Jamil",
+    "gender": "F",
+    "subjects": [
+      "Art"
+    ],
+    "qualification": "BFA Fine Arts",
+    "phone": "0301 0000000",
+    "email": "mariam.jamil@example.com",
+    "joined": "2016-01-01",
+    "classTeacherOf": null,
+    "status": "active"
+  },
+  {
+    "id": "T-27",
+    "name": "Mr. Sohail Khattak",
+    "gender": "M",
+    "subjects": [
+      "Games"
+    ],
+    "qualification": "BS Sports Sciences",
+    "phone": "0312 0000000",
+    "email": "sohail.khattak@example.com",
+    "joined": "2025-08-01",
+    "classTeacherOf": null,
+    "status": "active"
+  }
+]

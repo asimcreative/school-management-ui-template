@@ -1,0 +1,20 @@
+[
+  { "id": "NUR-A", "grade": "Nursery", "gradeOrder": 0, "section": "A", "scheme": "early", "room": "Room 1", "tuition": 4500, "classTeacherId": "T-01" },
+  { "id": "PREP-A", "grade": "Prep", "gradeOrder": 1, "section": "A", "scheme": "early", "room": "Room 2", "tuition": 4500, "classTeacherId": "T-02" },
+  { "id": "1-A", "grade": "Class 1", "gradeOrder": 2, "section": "A", "scheme": "primary", "room": "Room 3", "tuition": 5000, "classTeacherId": "T-03" },
+  { "id": "2-A", "grade": "Class 2", "gradeOrder": 3, "section": "A", "scheme": "primary", "room": "Room 4", "tuition": 5000, "classTeacherId": "T-04" },
+  { "id": "3-A", "grade": "Class 3", "gradeOrder": 4, "section": "A", "scheme": "primary", "room": "Room 5", "tuition": 5000, "classTeacherId": "T-05" },
+  { "id": "4-A", "grade": "Class 4", "gradeOrder": 5, "section": "A", "scheme": "primary", "room": "Room 6", "tuition": 5500, "classTeacherId": "T-06" },
+  { "id": "5-A", "grade": "Class 5", "gradeOrder": 6, "section": "A", "scheme": "primary", "room": "Room 7", "tuition": 5500, "classTeacherId": "T-07" },
+  { "id": "5-B", "grade": "Class 5", "gradeOrder": 6, "section": "B", "scheme": "primary", "room": "Room 8", "tuition": 5500, "classTeacherId": "T-08" },
+  { "id": "6-A", "grade": "Class 6", "gradeOrder": 7, "section": "A", "scheme": "middle", "room": "Room 9", "tuition": 6500, "classTeacherId": "T-09" },
+  { "id": "6-B", "grade": "Class 6", "gradeOrder": 7, "section": "B", "scheme": "middle", "room": "Room 10", "tuition": 6500, "classTeacherId": "T-12" },
+  { "id": "7-A", "grade": "Class 7", "gradeOrder": 8, "section": "A", "scheme": "middle", "room": "Room 11", "tuition": 6500, "classTeacherId": "T-14" },
+  { "id": "7-B", "grade": "Class 7", "gradeOrder": 8, "section": "B", "scheme": "middle", "room": "Room 12", "tuition": 6500, "classTeacherId": "T-17" },
+  { "id": "8-A", "grade": "Class 8", "gradeOrder": 9, "section": "A", "scheme": "middle", "room": "Room 13", "tuition": 6500, "classTeacherId": "T-18" },
+  { "id": "8-B", "grade": "Class 8", "gradeOrder": 9, "section": "B", "scheme": "middle", "room": "Room 14", "tuition": 6500, "classTeacherId": "T-10" },
+  { "id": "9-A", "grade": "Class 9", "gradeOrder": 10, "section": "A", "scheme": "matric", "room": "Room 15", "tuition": 7500, "classTeacherId": "T-15" },
+  { "id": "9-B", "grade": "Class 9", "gradeOrder": 10, "section": "B", "scheme": "matric", "room": "Room 16", "tuition": 7500, "classTeacherId": "T-19" },
+  { "id": "10-A", "grade": "Class 10", "gradeOrder": 11, "section": "A", "scheme": "matric", "room": "Room 17", "tuition": 7500, "classTeacherId": "T-20" },
+  { "id": "10-B", "grade": "Class 10", "gradeOrder": 11, "section": "B", "scheme": "matric", "room": "Room 18", "tuition": 7500, "classTeacherId": "T-21" }
+]

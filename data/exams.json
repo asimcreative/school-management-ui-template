@@ -1,0 +1,1118 @@
+{
+  "exams": [
+    { "id": "FT-2026", "name": "First Term Examination 2026", "held": "2026-09-14", "resultDate": "2026-09-30" },
+    { "id": "MT-2026", "name": "Mid-Term Examination 2026", "held": "2026-11-16", "resultDate": "2026-12-05" }
+  ],
+  "schemes": {
+    "early": [
+      { "name": "English", "total": 50 },
+      { "name": "Urdu", "total": 50 },
+      { "name": "Mathematics", "total": 50 },
+      { "name": "General Knowledge", "total": 50 }
+    ],
+    "primary": [
+      { "name": "English", "total": 100 },
+      { "name": "Urdu", "total": 100 },
+      { "name": "Mathematics", "total": 100 },
+      { "name": "Science", "total": 100 },
+      { "name": "Social Studies", "total": 50 },
+      { "name": "Islamiyat", "total": 50 }
+    ],
+    "primaryComputer": [
+      { "name": "English", "total": 100 },
+      { "name": "Urdu", "total": 100 },
+      { "name": "Mathematics", "total": 100 },
+      { "name": "Science", "total": 100 },
+      { "name": "Social Studies", "total": 50 },
+      { "name": "Islamiyat", "total": 50 },
+      { "name": "Computer", "total": 50 }
+    ],
+    "middle": [
+      { "name": "English", "total": 100 },
+      { "name": "Urdu", "total": 100 },
+      { "name": "Mathematics", "total": 100 },
+      { "name": "Science", "total": 100 },
+      { "name": "Social Studies", "total": 75 },
+      { "name": "Islamiyat", "total": 50 },
+      { "name": "Computer", "total": 50 }
+    ],
+    "matric": [
+      { "name": "English", "total": 75 },
+      { "name": "Urdu", "total": 75 },
+      { "name": "Islamiyat", "total": 50 },
+      { "name": "Pakistan Studies", "total": 50 },
+      { "name": "Mathematics", "total": 75 },
+      { "name": "Physics", "total": 65 },
+      { "name": "Chemistry", "total": 65 },
+      { "name": "Biology", "total": 65 }
+    ]
+  },
+  "classSchemes": { "NUR-A": "early", "PREP-A": "early", "1-A": "primary", "2-A": "primary", "3-A": "primaryComputer", "4-A": "primaryComputer", "5-A": "primaryComputer", "5-B": "primaryComputer", "6-A": "middle", "6-B": "middle", "7-A": "middle", "7-B": "middle", "8-A": "middle", "8-B": "middle", "9-A": "matric", "9-B": "matric", "10-A": "matric", "10-B": "matric" },
+  "marks": [
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1001",
+      "marks": { "English": 27, "Urdu": 24, "Mathematics": 23, "General Knowledge": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1001",
+      "marks": { "English": 23, "Urdu": 28, "Mathematics": 25, "General Knowledge": 25 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1002",
+      "marks": { "English": 35, "Urdu": 37, "Mathematics": 32, "General Knowledge": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1002",
+      "marks": { "English": 43, "Urdu": 39, "Mathematics": 40, "General Knowledge": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1003",
+      "marks": { "English": 28, "Urdu": 35, "Mathematics": 33, "General Knowledge": 31 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1003",
+      "marks": { "English": 31, "Urdu": 34, "Mathematics": 34, "General Knowledge": 40 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1004",
+      "marks": { "English": 40, "Urdu": 37, "Mathematics": 37, "General Knowledge": 31 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1004",
+      "marks": { "English": 32, "Urdu": 33, "Mathematics": 41, "General Knowledge": 34 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1005",
+      "marks": { "English": 32, "Urdu": 41, "Mathematics": 34, "General Knowledge": 39 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1005",
+      "marks": { "English": 34, "Urdu": 42, "Mathematics": 38, "General Knowledge": 39 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1006",
+      "marks": { "English": 36, "Urdu": 37, "Mathematics": 38, "General Knowledge": 33 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1006",
+      "marks": { "English": 41, "Urdu": 43, "Mathematics": 33, "General Knowledge": 39 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1007",
+      "marks": { "English": 26, "Urdu": 18, "Mathematics": 26, "General Knowledge": 16 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1007",
+      "marks": { "English": 28, "Urdu": 28, "Mathematics": 17, "General Knowledge": 25 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1008",
+      "marks": { "English": 35, "Urdu": 39, "Mathematics": 32, "General Knowledge": 31 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1008",
+      "marks": { "English": 41, "Urdu": 30, "Mathematics": 42, "General Knowledge": 34 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1009",
+      "marks": { "English": 50, "Urdu": 49, "Mathematics": 41, "General Knowledge": 39 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1009",
+      "marks": { "English": 42, "Urdu": 41, "Mathematics": 50, "General Knowledge": 44 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1010",
+      "marks": { "English": 45, "Urdu": 48, "Mathematics": 43, "General Knowledge": 50 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1010",
+      "marks": { "English": 42, "Urdu": 50, "Mathematics": 47, "General Knowledge": 48 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1011",
+      "marks": { "English": 36, "Urdu": 41, "Mathematics": 32, "General Knowledge": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1011",
+      "marks": { "English": 34, "Urdu": 43, "Mathematics": 33, "General Knowledge": 41 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1012",
+      "marks": { "English": 33, "Urdu": 31, "Mathematics": 32, "General Knowledge": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1012",
+      "marks": { "English": 38, "Urdu": 35, "Mathematics": 28, "General Knowledge": 30 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1013",
+      "marks": { "English": 87, "Urdu": 89, "Mathematics": 82, "Science": 83, "Social Studies": 39, "Islamiyat": 35 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1013",
+      "marks": { "English": 88, "Urdu": 75, "Mathematics": 87, "Science": 83, "Social Studies": 42, "Islamiyat": 41 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1014",
+      "marks": { "English": 83, "Urdu": 69, "Mathematics": 77, "Science": 71, "Social Studies": 43, "Islamiyat": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1014",
+      "marks": { "English": 85, "Urdu": 73, "Mathematics": 74, "Science": 69, "Social Studies": 43, "Islamiyat": 36 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1015",
+      "marks": { "English": 87, "Urdu": 80, "Mathematics": 68, "Science": 78, "Social Studies": 40, "Islamiyat": 45 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1015",
+      "marks": { "English": 70, "Urdu": 75, "Mathematics": 75, "Science": 81, "Social Studies": 37, "Islamiyat": 37 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1016",
+      "marks": { "English": 62, "Urdu": 65, "Mathematics": 59, "Science": 59, "Social Studies": 38, "Islamiyat": 32 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1016",
+      "marks": { "English": 70, "Urdu": 60, "Mathematics": 82, "Science": 63, "Social Studies": 36, "Islamiyat": 38 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1017",
+      "marks": { "English": 77, "Urdu": 64, "Mathematics": 66, "Science": 62, "Social Studies": 31, "Islamiyat": 37 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1018",
+      "marks": { "English": 75, "Urdu": 87, "Mathematics": 88, "Science": 87, "Social Studies": 48, "Islamiyat": 44 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1018",
+      "marks": { "English": 81, "Urdu": 84, "Mathematics": 94, "Science": 96, "Social Studies": 45, "Islamiyat": 47 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1019",
+      "marks": { "English": 92, "Urdu": 90, "Mathematics": 84, "Science": 82, "Social Studies": 40, "Islamiyat": 36 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1019",
+      "marks": { "English": 85, "Urdu": 94, "Mathematics": 94, "Science": 92, "Social Studies": 48, "Islamiyat": 48 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1020",
+      "marks": { "English": 85, "Urdu": 83, "Mathematics": 75, "Science": 76, "Social Studies": 37, "Islamiyat": 42 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1020",
+      "marks": { "English": 77, "Urdu": 82, "Mathematics": 86, "Science": 73, "Social Studies": 37, "Islamiyat": 37 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1021",
+      "marks": { "English": 86, "Urdu": 92, "Mathematics": 94, "Science": 83, "Social Studies": 50, "Islamiyat": 50 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1021",
+      "marks": { "English": 99, "Urdu": 99, "Mathematics": 88, "Science": 85, "Social Studies": 49, "Islamiyat": 48 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1022",
+      "marks": { "English": 79, "Urdu": 96, "Mathematics": 80, "Science": 80, "Social Studies": 49, "Islamiyat": 49 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1022",
+      "marks": { "English": 90, "Urdu": 80, "Mathematics": 90, "Science": 81, "Social Studies": 46, "Islamiyat": 42 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1023",
+      "marks": { "English": 49, "Urdu": 54, "Mathematics": 41, "Science": 41, "Social Studies": 20, "Islamiyat": 26 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1023",
+      "marks": { "English": 34, "Urdu": 44, "Mathematics": 53, "Science": 49, "Social Studies": 24, "Islamiyat": 21 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1024",
+      "marks": { "English": 51, "Urdu": 45, "Mathematics": 67, "Science": 49, "Social Studies": 31, "Islamiyat": 33 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1024",
+      "marks": { "English": 51, "Urdu": 61, "Mathematics": 66, "Science": 64, "Social Studies": 26, "Islamiyat": 30 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1025",
+      "marks": { "English": 84, "Urdu": 72, "Mathematics": 78, "Science": 85, "Social Studies": 31, "Islamiyat": 39, "Computer": 31 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1025",
+      "marks": { "English": 75, "Urdu": 87, "Mathematics": 87, "Science": 84, "Social Studies": 32, "Islamiyat": 39, "Computer": 39 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1026",
+      "marks": { "English": 65, "Urdu": 73, "Mathematics": 73, "Science": 70, "Social Studies": 38, "Islamiyat": 37, "Computer": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1026",
+      "marks": { "English": 70, "Urdu": 74, "Mathematics": 83, "Science": 65, "Social Studies": 29, "Islamiyat": 39, "Computer": 40 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1027",
+      "marks": { "English": 74, "Urdu": 80, "Mathematics": 84, "Science": 75, "Social Studies": 34, "Islamiyat": 40, "Computer": 33 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1027",
+      "marks": { "English": 74, "Urdu": 79, "Mathematics": 71, "Science": 76, "Social Studies": 37, "Islamiyat": 45, "Computer": 40 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1028",
+      "marks": { "English": 56, "Urdu": 63, "Mathematics": 67, "Science": 54, "Social Studies": 32, "Islamiyat": 30, "Computer": 32 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1028",
+      "marks": { "English": 59, "Urdu": 66, "Mathematics": 70, "Science": 70, "Social Studies": 33, "Islamiyat": 25, "Computer": 32 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1029",
+      "marks": { "English": 88, "Urdu": 99, "Mathematics": 99, "Science": 82, "Social Studies": 43, "Islamiyat": 39, "Computer": 45 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1029",
+      "marks": { "English": 84, "Urdu": 99, "Mathematics": 97, "Science": 83, "Social Studies": 48, "Islamiyat": 49, "Computer": 49 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1030",
+      "marks": { "English": 48, "Urdu": 48, "Mathematics": 53, "Science": 39, "Social Studies": 24, "Islamiyat": 23, "Computer": 23 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1030",
+      "marks": { "English": 33, "Urdu": 31, "Mathematics": 32, "Science": 40, "Social Studies": 19, "Islamiyat": 19, "Computer": 27 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1031",
+      "marks": { "English": 60, "Urdu": 83, "Mathematics": 70, "Science": 83, "Social Studies": 30, "Islamiyat": 41, "Computer": 32 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1031",
+      "marks": { "English": 82, "Urdu": 63, "Mathematics": 70, "Science": 78, "Social Studies": 42, "Islamiyat": 42, "Computer": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1032",
+      "marks": { "English": 69, "Urdu": 85, "Mathematics": 82, "Science": 84, "Social Studies": 39, "Islamiyat": 35, "Computer": 43 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1032",
+      "marks": { "English": 67, "Urdu": 85, "Mathematics": 75, "Science": 72, "Social Studies": 43, "Islamiyat": 39, "Computer": 40 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1033",
+      "marks": { "English": 61, "Urdu": 54, "Mathematics": 56, "Science": 42, "Social Studies": 31, "Islamiyat": 30, "Computer": 19 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1033",
+      "marks": { "English": 57, "Urdu": 45, "Mathematics": 63, "Science": 44, "Social Studies": 24, "Islamiyat": 30, "Computer": 28 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1034",
+      "marks": { "English": 58, "Urdu": 67, "Mathematics": 69, "Science": 60, "Social Studies": 35, "Islamiyat": 35, "Computer": 29 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1034",
+      "marks": { "English": 59, "Urdu": 80, "Mathematics": 66, "Science": 70, "Social Studies": 32, "Islamiyat": 30, "Computer": 30 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1035",
+      "marks": { "English": 72, "Urdu": 79, "Mathematics": 77, "Science": 78, "Social Studies": 38, "Islamiyat": 36, "Computer": 41 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1035",
+      "marks": { "English": 88, "Urdu": 76, "Mathematics": 71, "Science": 87, "Social Studies": 36, "Islamiyat": 38, "Computer": 41 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1036",
+      "marks": { "English": 53, "Urdu": 51, "Mathematics": 59, "Science": 44, "Social Studies": 26, "Islamiyat": 24, "Computer": 25 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1036",
+      "marks": { "English": 47, "Urdu": 56, "Mathematics": 42, "Science": 55, "Social Studies": 30, "Islamiyat": 26, "Computer": 23 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1037",
+      "marks": { "English": 96, "Urdu": 85, "Mathematics": 79, "Science": 77, "Social Studies": 39, "Islamiyat": 46, "Computer": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1037",
+      "marks": { "English": 76, "Urdu": 84, "Mathematics": 99, "Science": 83, "Social Studies": 44, "Islamiyat": 50, "Computer": 41 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1038",
+      "marks": { "English": 42, "Urdu": 49, "Mathematics": 62, "Science": 64, "Social Studies": 30, "Islamiyat": 32, "Computer": 21 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1038",
+      "marks": { "English": 48, "Urdu": 66, "Mathematics": 43, "Science": 56, "Social Studies": 26, "Islamiyat": 24, "Computer": 33 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1039",
+      "marks": { "English": 99, "Urdu": 98, "Mathematics": 78, "Science": 84, "Social Studies": 47, "Islamiyat": 49, "Computer": 47 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1039",
+      "marks": { "English": 99, "Urdu": 81, "Mathematics": 98, "Science": 99, "Social Studies": 40, "Islamiyat": 50, "Computer": 44 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1040",
+      "marks": { "English": 39, "Urdu": 49, "Mathematics": 49, "Science": 52, "Social Studies": 26, "Islamiyat": 25, "Computer": 25 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1040",
+      "marks": { "English": 47, "Urdu": 40, "Mathematics": 39, "Science": 49, "Social Studies": 22, "Islamiyat": 25, "Computer": 27 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1041",
+      "marks": { "English": 79, "Urdu": 77, "Mathematics": 82, "Science": 60, "Social Studies": 30, "Islamiyat": 35, "Computer": 33 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1041",
+      "marks": { "English": 76, "Urdu": 77, "Mathematics": 79, "Science": 68, "Social Studies": 43, "Islamiyat": 41, "Computer": 34 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1042",
+      "marks": { "English": 47, "Urdu": 55, "Mathematics": 51, "Science": 59, "Social Studies": 24, "Islamiyat": 31, "Computer": 35 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1042",
+      "marks": { "English": 58, "Urdu": 71, "Mathematics": 60, "Science": 67, "Social Studies": 35, "Islamiyat": 37, "Computer": 33 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1043",
+      "marks": { "English": 72, "Urdu": 73, "Mathematics": 65, "Science": 56, "Social Studies": 34, "Islamiyat": 31, "Computer": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1043",
+      "marks": { "English": 67, "Urdu": 58, "Mathematics": 69, "Science": 75, "Social Studies": 34, "Islamiyat": 40, "Computer": 36 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1044",
+      "marks": { "English": 63, "Urdu": 70, "Mathematics": 68, "Science": 81, "Social Studies": 37, "Islamiyat": 38, "Computer": 38 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1044",
+      "marks": { "English": 80, "Urdu": 61, "Mathematics": 59, "Science": 80, "Social Studies": 33, "Islamiyat": 36, "Computer": 35 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1045",
+      "marks": { "English": 30, "Urdu": 36, "Mathematics": 30, "Science": 48, "Social Studies": 16, "Islamiyat": 21, "Computer": 14 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1045",
+      "marks": { "English": 36, "Urdu": 41, "Mathematics": 37, "Science": 35, "Social Studies": 21, "Islamiyat": 21, "Computer": 15 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1046",
+      "marks": { "English": 96, "Urdu": 98, "Mathematics": 80, "Science": 81, "Social Studies": 39, "Islamiyat": 39, "Computer": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1046",
+      "marks": { "English": 95, "Urdu": 83, "Mathematics": 81, "Science": 95, "Social Studies": 38, "Islamiyat": 50, "Computer": 45 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1047",
+      "marks": { "English": 88, "Urdu": 88, "Mathematics": 93, "Science": 73, "Social Studies": 41, "Islamiyat": 40, "Computer": 42 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1047",
+      "marks": { "English": 76, "Urdu": 84, "Mathematics": 93, "Science": 76, "Social Studies": 46, "Islamiyat": 37, "Computer": 40 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1048",
+      "marks": { "English": 48, "Urdu": 44, "Mathematics": 43, "Science": 38, "Social Studies": 25, "Islamiyat": 20, "Computer": 19 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1048",
+      "marks": { "English": 45, "Urdu": 57, "Mathematics": 55, "Science": 53, "Social Studies": 20, "Islamiyat": 22, "Computer": 19 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1049",
+      "marks": { "English": 77, "Urdu": 82, "Mathematics": 70, "Science": 83, "Social Studies": 62, "Islamiyat": 38, "Computer": 37 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1049",
+      "marks": { "English": 82, "Urdu": 85, "Mathematics": 83, "Science": 68, "Social Studies": 51, "Islamiyat": 40, "Computer": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1050",
+      "marks": { "English": 74, "Urdu": 77, "Mathematics": 54, "Science": 65, "Social Studies": 55, "Islamiyat": 32, "Computer": 33 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1050",
+      "marks": { "English": 58, "Urdu": 78, "Mathematics": 70, "Science": 59, "Social Studies": 46, "Islamiyat": 27, "Computer": 39 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1051",
+      "marks": { "English": 47, "Urdu": 55, "Mathematics": 59, "Science": 61, "Social Studies": 47, "Islamiyat": 28, "Computer": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1051",
+      "marks": { "English": 64, "Urdu": 57, "Mathematics": 60, "Science": 61, "Social Studies": 48, "Islamiyat": 29, "Computer": 22 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1052",
+      "marks": { "English": 94, "Urdu": 83, "Mathematics": 96, "Science": 99, "Social Studies": 74, "Islamiyat": 50, "Computer": 49 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1053",
+      "marks": { "English": 72, "Urdu": 71, "Mathematics": 84, "Science": 76, "Social Studies": 62, "Islamiyat": 43, "Computer": 32 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1053",
+      "marks": { "English": 77, "Urdu": 64, "Mathematics": 72, "Science": 74, "Social Studies": 63, "Islamiyat": 44, "Computer": 39 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1054",
+      "marks": { "English": 88, "Urdu": 83, "Mathematics": 95, "Science": 84, "Social Studies": 59, "Islamiyat": 43, "Computer": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1054",
+      "marks": { "English": 75, "Urdu": 91, "Mathematics": 97, "Science": 91, "Social Studies": 69, "Islamiyat": 42, "Computer": 41 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1055",
+      "marks": { "English": 85, "Urdu": 91, "Mathematics": 82, "Science": 89, "Social Studies": 72, "Islamiyat": 42, "Computer": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1055",
+      "marks": { "English": 94, "Urdu": 99, "Mathematics": 99, "Science": 99, "Social Studies": 62, "Islamiyat": 50, "Computer": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1056",
+      "marks": { "English": 95, "Urdu": 92, "Mathematics": 87, "Science": 95, "Social Studies": 74, "Islamiyat": 44, "Computer": 46 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1056",
+      "marks": { "English": 83, "Urdu": 84, "Mathematics": 99, "Science": 98, "Social Studies": 69, "Islamiyat": 41, "Computer": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1057",
+      "marks": { "English": 73, "Urdu": 72, "Mathematics": 75, "Science": 67, "Social Studies": 49, "Islamiyat": 37, "Computer": 40 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1057",
+      "marks": { "English": 68, "Urdu": 77, "Mathematics": 88, "Science": 73, "Social Studies": 53, "Islamiyat": 34, "Computer": 42 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1058",
+      "marks": { "English": 76, "Urdu": 89, "Mathematics": 90, "Science": 78, "Social Studies": 58, "Islamiyat": 33, "Computer": 35 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1058",
+      "marks": { "English": 92, "Urdu": 87, "Mathematics": 71, "Science": 72, "Social Studies": 70, "Islamiyat": 40, "Computer": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1059",
+      "marks": { "English": 66, "Urdu": 63, "Mathematics": 69, "Science": 58, "Social Studies": 56, "Islamiyat": 32, "Computer": 31 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1059",
+      "marks": { "English": 81, "Urdu": 84, "Mathematics": 74, "Science": 84, "Social Studies": 50, "Islamiyat": 33, "Computer": 33 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1060",
+      "marks": { "English": 36, "Urdu": 53, "Mathematics": 56, "Science": 35, "Social Studies": 29, "Islamiyat": 28, "Computer": 24 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1060",
+      "marks": { "English": 35, "Urdu": 55, "Mathematics": 57, "Science": 41, "Social Studies": 35, "Islamiyat": 28, "Computer": 17 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1061",
+      "marks": { "English": 80, "Urdu": 71, "Mathematics": 77, "Science": 78, "Social Studies": 60, "Islamiyat": 39, "Computer": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1061",
+      "marks": { "English": 63, "Urdu": 72, "Mathematics": 69, "Science": 78, "Social Studies": 62, "Islamiyat": 36, "Computer": 37 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1062",
+      "marks": { "English": 84, "Urdu": 89, "Mathematics": 75, "Science": 73, "Social Studies": 58, "Islamiyat": 35, "Computer": 43 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1062",
+      "marks": { "English": 74, "Urdu": 77, "Mathematics": 81, "Science": 75, "Social Studies": 56, "Islamiyat": 44, "Computer": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1063",
+      "marks": { "English": 89, "Urdu": 84, "Mathematics": 81, "Science": 96, "Social Studies": 71, "Islamiyat": 48, "Computer": 50 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1063",
+      "marks": { "English": 99, "Urdu": 99, "Mathematics": 87, "Science": 83, "Social Studies": 67, "Islamiyat": 47, "Computer": 48 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1064",
+      "marks": { "English": 62, "Urdu": 67, "Mathematics": 71, "Science": 75, "Social Studies": 58, "Islamiyat": 28, "Computer": 34 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1064",
+      "marks": { "English": 77, "Urdu": 73, "Mathematics": 64, "Science": 71, "Social Studies": 54, "Islamiyat": 37, "Computer": 37 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1065",
+      "marks": { "English": 70, "Urdu": 69, "Mathematics": 52, "Science": 56, "Social Studies": 53, "Islamiyat": 32, "Computer": 28 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1065",
+      "marks": { "English": 54, "Urdu": 59, "Mathematics": 67, "Science": 53, "Social Studies": 45, "Islamiyat": 35, "Computer": 29 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1066",
+      "marks": { "English": 59, "Urdu": 66, "Mathematics": 59, "Science": 78, "Social Studies": 57, "Islamiyat": 41, "Computer": 38 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1066",
+      "marks": { "English": 71, "Urdu": 79, "Mathematics": 62, "Science": 69, "Social Studies": 48, "Islamiyat": 35, "Computer": 31 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1067",
+      "marks": { "English": 45, "Urdu": 52, "Mathematics": 48, "Science": 42, "Social Studies": 30, "Islamiyat": 26, "Computer": 20 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1067",
+      "marks": { "English": 58, "Urdu": 36, "Mathematics": 45, "Science": 50, "Social Studies": 30, "Islamiyat": 20, "Computer": 21 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1068",
+      "marks": { "English": 53, "Urdu": 61, "Mathematics": 63, "Science": 61, "Social Studies": 41, "Islamiyat": 37, "Computer": 27 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1068",
+      "marks": { "English": 57, "Urdu": 75, "Mathematics": 62, "Science": 70, "Social Studies": 55, "Islamiyat": 38, "Computer": 27 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1069",
+      "marks": { "English": 48, "Urdu": 38, "Mathematics": 30, "Science": 50, "Social Studies": 28, "Islamiyat": 19, "Computer": 21 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1069",
+      "marks": { "English": 49, "Urdu": 52, "Mathematics": 31, "Science": 44, "Social Studies": 24, "Islamiyat": 15, "Computer": 17 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1070",
+      "marks": { "English": 37, "Urdu": 26, "Mathematics": 31, "Science": 41, "Social Studies": 29, "Islamiyat": 23, "Computer": 18 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1070",
+      "marks": { "English": 37, "Urdu": "A", "Mathematics": 41, "Science": 29, "Social Studies": 24, "Islamiyat": 25, "Computer": 20 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1071",
+      "marks": { "English": 66, "Urdu": 50, "Mathematics": 59, "Science": 56, "Social Studies": 38, "Islamiyat": 31, "Computer": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1071",
+      "marks": { "English": 51, "Urdu": 66, "Mathematics": 45, "Science": 65, "Social Studies": 42, "Islamiyat": 26, "Computer": 27 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1072",
+      "marks": { "English": 64, "Urdu": 73, "Mathematics": 64, "Science": 63, "Social Studies": 52, "Islamiyat": 39, "Computer": 36 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1072",
+      "marks": { "English": 74, "Urdu": 81, "Mathematics": 76, "Science": 67, "Social Studies": 49, "Islamiyat": 36, "Computer": 35 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1073",
+      "marks": { "English": 60, "Urdu": 42, "Mathematics": 58, "Science": 63, "Social Studies": 37, "Islamiyat": 20, "Computer": 29 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1073",
+      "marks": { "English": 52, "Urdu": 45, "Mathematics": 63, "Science": 50, "Social Studies": 36, "Islamiyat": 26, "Computer": 25 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1074",
+      "marks": { "English": 46, "Urdu": 46, "Mathematics": 37, "Science": 46, "Social Studies": 36, "Islamiyat": 13, "Computer": 14 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1074",
+      "marks": { "English": 29, "Urdu": 34, "Mathematics": 30, "Science": 42, "Social Studies": 38, "Islamiyat": 25, "Computer": 15 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1075",
+      "marks": { "English": 73, "Urdu": 68, "Mathematics": 71, "Science": 69, "Social Studies": 64, "Islamiyat": 34, "Computer": 38 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1075",
+      "marks": { "English": 77, "Urdu": 66, "Mathematics": 78, "Science": 76, "Social Studies": 62, "Islamiyat": 38, "Computer": 36 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1076",
+      "marks": { "English": 70, "Urdu": 57, "Mathematics": 69, "Science": 56, "Social Studies": 47, "Islamiyat": 29, "Computer": 37 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1076",
+      "marks": { "English": 74, "Urdu": 65, "Mathematics": 72, "Science": 73, "Social Studies": 51, "Islamiyat": 34, "Computer": 39 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1077",
+      "marks": { "English": 47, "Urdu": 26, "Mathematics": 41, "Science": 36, "Social Studies": 19, "Islamiyat": 21, "Computer": 15 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1077",
+      "marks": { "English": 42, "Urdu": 28, "Mathematics": 39, "Science": 34, "Social Studies": 28, "Islamiyat": 13, "Computer": 17 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1078",
+      "marks": { "English": 68, "Urdu": 61, "Mathematics": 66, "Science": 47, "Social Studies": 46, "Islamiyat": 32, "Computer": 29 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1078",
+      "marks": { "English": 70, "Urdu": 71, "Mathematics": 58, "Science": 62, "Social Studies": 53, "Islamiyat": 34, "Computer": 34 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1079",
+      "marks": { "English": 49, "Urdu": 57, "Mathematics": 52, "Science": 43, "Social Studies": 43, "Islamiyat": 29, "Computer": 20 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1079",
+      "marks": { "English": 58, "Urdu": 58, "Mathematics": 61, "Science": 50, "Social Studies": 39, "Islamiyat": 23, "Computer": 19 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1080",
+      "marks": { "English": 77, "Urdu": 91, "Mathematics": 73, "Science": 76, "Social Studies": 57, "Islamiyat": 46, "Computer": 43 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1080",
+      "marks": { "English": 70, "Urdu": 84, "Mathematics": 80, "Science": 76, "Social Studies": 57, "Islamiyat": 43, "Computer": 41 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1081",
+      "marks": { "English": 81, "Urdu": 92, "Mathematics": 78, "Science": 78, "Social Studies": 68, "Islamiyat": 43, "Computer": 41 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1081",
+      "marks": { "English": 94, "Urdu": 94, "Mathematics": 85, "Science": 92, "Social Studies": 69, "Islamiyat": 40, "Computer": 44 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1082",
+      "marks": { "English": 37, "Urdu": 40, "Mathematics": 43, "Science": 31, "Social Studies": 31, "Islamiyat": 17, "Computer": 20 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1082",
+      "marks": { "English": 43, "Urdu": 55, "Mathematics": 52, "Science": 43, "Social Studies": 35, "Islamiyat": 18, "Computer": 19 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1083",
+      "marks": { "English": 80, "Urdu": 72, "Mathematics": 64, "Science": 74, "Social Studies": 65, "Islamiyat": 37, "Computer": 38 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1083",
+      "marks": { "English": 76, "Urdu": 78, "Mathematics": 78, "Science": 67, "Social Studies": 64, "Islamiyat": 36, "Computer": 44 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1084",
+      "marks": { "English": 46, "Urdu": 57, "Mathematics": 43, "Science": 48, "Social Studies": 42, "Islamiyat": 22, "Computer": 25 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1084",
+      "marks": { "English": 56, "Urdu": 50, "Mathematics": 65, "Science": 45, "Social Studies": 49, "Islamiyat": 24, "Computer": 27 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1085",
+      "marks": { "English": 40, "Urdu": 40, "Islamiyat": 25, "Pakistan Studies": 31, "Mathematics": 37, "Physics": 32, "Chemistry": 33, "Biology": 34 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1085",
+      "marks": { "English": 36, "Urdu": 48, "Islamiyat": 29, "Pakistan Studies": 24, "Mathematics": 36, "Physics": 40, "Chemistry": 44, "Biology": 34 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1086",
+      "marks": { "English": 54, "Urdu": 58, "Islamiyat": 45, "Pakistan Studies": 43, "Mathematics": 68, "Physics": 57, "Chemistry": 55, "Biology": 59 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1086",
+      "marks": { "English": 53, "Urdu": 56, "Islamiyat": 41, "Pakistan Studies": 42, "Mathematics": 69, "Physics": 55, "Chemistry": 54, "Biology": 57 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1087",
+      "marks": { "English": 70, "Urdu": 52, "Islamiyat": 37, "Pakistan Studies": 41, "Mathematics": 70, "Physics": 56, "Chemistry": 53, "Biology": 56 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1087",
+      "marks": { "English": 68, "Urdu": 70, "Islamiyat": 39, "Pakistan Studies": 40, "Mathematics": 60, "Physics": 49, "Chemistry": 47, "Biology": 55 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1088",
+      "marks": { "English": 37, "Urdu": 39, "Islamiyat": 27, "Pakistan Studies": 24, "Mathematics": 45, "Physics": 37, "Chemistry": 38, "Biology": 39 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1088",
+      "marks": { "English": 47, "Urdu": 32, "Islamiyat": 22, "Pakistan Studies": 30, "Mathematics": 32, "Physics": 31, "Chemistry": 31, "Biology": 35 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1089",
+      "marks": { "English": 31, "Urdu": 32, "Islamiyat": 26, "Pakistan Studies": 23, "Mathematics": 33, "Physics": 29, "Chemistry": 42, "Biology": 30 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1090",
+      "marks": { "English": 47, "Urdu": 44, "Islamiyat": 31, "Pakistan Studies": 38, "Mathematics": 42, "Physics": 50, "Chemistry": 51, "Biology": 37 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1090",
+      "marks": { "English": 60, "Urdu": 57, "Islamiyat": 40, "Pakistan Studies": 31, "Mathematics": 47, "Physics": 49, "Chemistry": 44, "Biology": 52 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1091",
+      "marks": { "English": 56, "Urdu": 61, "Islamiyat": 45, "Pakistan Studies": 42, "Mathematics": 68, "Physics": 56, "Chemistry": 63, "Biology": 51 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1091",
+      "marks": { "English": 71, "Urdu": 71, "Islamiyat": 45, "Pakistan Studies": 48, "Mathematics": 61, "Physics": 51, "Chemistry": 55, "Biology": 62 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1092",
+      "marks": { "English": 48, "Urdu": 32, "Islamiyat": 26, "Pakistan Studies": 24, "Mathematics": 37, "Physics": 37, "Chemistry": 31, "Biology": 41 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1092",
+      "marks": { "English": 48, "Urdu": 43, "Islamiyat": 24, "Pakistan Studies": 28, "Mathematics": 33, "Physics": 39, "Chemistry": 29, "Biology": 42 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1093",
+      "marks": { "English": 72, "Urdu": 70, "Islamiyat": 45, "Pakistan Studies": 49, "Mathematics": 70, "Physics": 48, "Chemistry": 53, "Biology": 63 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1093",
+      "marks": { "English": 63, "Urdu": 70, "Islamiyat": 47, "Pakistan Studies": 41, "Mathematics": 63, "Physics": 61, "Chemistry": 54, "Biology": 63 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1094",
+      "marks": { "English": 48, "Urdu": 44, "Islamiyat": 27, "Pakistan Studies": 29, "Mathematics": 47, "Physics": 44, "Chemistry": 40, "Biology": 37 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1094",
+      "marks": { "English": 45, "Urdu": 47, "Islamiyat": 38, "Pakistan Studies": 33, "Mathematics": 44, "Physics": 36, "Chemistry": 47, "Biology": 45 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1095",
+      "marks": { "English": 42, "Urdu": 50, "Islamiyat": 27, "Pakistan Studies": 28, "Mathematics": 52, "Physics": 35, "Chemistry": 48, "Biology": 35 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1095",
+      "marks": { "English": 54, "Urdu": 51, "Islamiyat": 29, "Pakistan Studies": 36, "Mathematics": 55, "Physics": 47, "Chemistry": 36, "Biology": 43 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1096",
+      "marks": { "English": 39, "Urdu": 32, "Islamiyat": 16, "Pakistan Studies": 21, "Mathematics": 39, "Physics": 22, "Chemistry": 21, "Biology": 22 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1096",
+      "marks": { "English": 25, "Urdu": 32, "Islamiyat": 21, "Pakistan Studies": 24, "Mathematics": 27, "Physics": 33, "Chemistry": 36, "Biology": 29 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1097",
+      "marks": { "English": 50, "Urdu": 48, "Islamiyat": 32, "Pakistan Studies": 35, "Mathematics": 59, "Physics": 53, "Chemistry": 47, "Biology": 53 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1097",
+      "marks": { "English": 64, "Urdu": 66, "Islamiyat": 41, "Pakistan Studies": 42, "Mathematics": 52, "Physics": 58, "Chemistry": 55, "Biology": 46 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1098",
+      "marks": { "English": 48, "Urdu": 62, "Islamiyat": 38, "Pakistan Studies": 38, "Mathematics": 63, "Physics": 55, "Chemistry": 47, "Biology": 52 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1098",
+      "marks": { "English": 51, "Urdu": 48, "Islamiyat": 38, "Pakistan Studies": 40, "Mathematics": 47, "Physics": 51, "Chemistry": 44, "Biology": 54 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1099",
+      "marks": { "English": 48, "Urdu": 47, "Islamiyat": 38, "Pakistan Studies": 36, "Mathematics": 45, "Physics": 46, "Chemistry": 43, "Biology": 37 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1099",
+      "marks": { "English": 49, "Urdu": 46, "Islamiyat": 38, "Pakistan Studies": 30, "Mathematics": 54, "Physics": 37, "Chemistry": 50, "Biology": 47 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1100",
+      "marks": { "English": 34, "Urdu": 33, "Islamiyat": 20, "Pakistan Studies": 14, "Mathematics": 29, "Physics": 19, "Chemistry": 23, "Biology": 20 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1100",
+      "marks": { "English": 37, "Urdu": 30, "Islamiyat": 26, "Pakistan Studies": 16, "Mathematics": 35, "Physics": 33, "Chemistry": 26, "Biology": 32 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1101",
+      "marks": { "English": 62, "Urdu": 73, "Islamiyat": 49, "Pakistan Studies": 45, "Mathematics": 74, "Physics": 64, "Chemistry": 63, "Biology": 64 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1101",
+      "marks": { "English": 68, "Urdu": 69, "Islamiyat": 50, "Pakistan Studies": 50, "Mathematics": 74, "Physics": 64, "Chemistry": 57, "Biology": 64 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1102",
+      "marks": { "English": 40, "Urdu": 41, "Islamiyat": 32, "Pakistan Studies": 22, "Mathematics": 42, "Physics": 40, "Chemistry": 38, "Biology": 30 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1102",
+      "marks": { "English": 38, "Urdu": 49, "Islamiyat": 32, "Pakistan Studies": 28, "Mathematics": 45, "Physics": 41, "Chemistry": 37, "Biology": 33 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1103",
+      "marks": { "English": 39, "Urdu": 44, "Islamiyat": 34, "Pakistan Studies": 24, "Mathematics": 41, "Physics": 36, "Chemistry": 37, "Biology": 37 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1103",
+      "marks": { "English": 51, "Urdu": 41, "Islamiyat": 24, "Pakistan Studies": 24, "Mathematics": 53, "Physics": 36, "Chemistry": 41, "Biology": 39 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1104",
+      "marks": { "English": 61, "Urdu": 72, "Islamiyat": 47, "Pakistan Studies": 47, "Mathematics": 70, "Physics": 64, "Chemistry": 51, "Biology": 62 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1104",
+      "marks": { "English": 64, "Urdu": 74, "Islamiyat": 46, "Pakistan Studies": 41, "Mathematics": 62, "Physics": 64, "Chemistry": 55, "Biology": 60 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1105",
+      "marks": { "English": 38, "Urdu": 33, "Islamiyat": 25, "Pakistan Studies": 16, "Mathematics": 31, "Physics": 28, "Chemistry": 33, "Biology": 19 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1105",
+      "marks": { "English": 34, "Urdu": 34, "Islamiyat": 17, "Pakistan Studies": 23, "Mathematics": 31, "Physics": 21, "Chemistry": 26, "Biology": 24 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1106",
+      "marks": { "English": 28, "Urdu": 35, "Islamiyat": 21, "Pakistan Studies": 27, "Mathematics": 45, "Physics": 37, "Chemistry": 38, "Biology": 35 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1106",
+      "marks": { "English": 32, "Urdu": 29, "Islamiyat": 29, "Pakistan Studies": 21, "Mathematics": 46, "Physics": 29, "Chemistry": 41, "Biology": 37 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1107",
+      "marks": { "English": 73, "Urdu": 66, "Islamiyat": 42, "Pakistan Studies": 44, "Mathematics": 73, "Physics": 51, "Chemistry": 56, "Biology": 53 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1107",
+      "marks": { "English": 66, "Urdu": 74, "Islamiyat": 49, "Pakistan Studies": 46, "Mathematics": 70, "Physics": 58, "Chemistry": 64, "Biology": 58 }
+    },
+    {
+      "examId": "FT-2026",
+      "studentId": "S-1108",
+      "marks": { "English": 22, "Urdu": 23, "Islamiyat": 16, "Pakistan Studies": 12, "Mathematics": 21, "Physics": 22, "Chemistry": 17, "Biology": 28 }
+    },
+    {
+      "examId": "MT-2026",
+      "studentId": "S-1108",
+      "marks": { "English": 20, "Urdu": 36, "Islamiyat": 18, "Pakistan Studies": 15, "Mathematics": 21, "Physics": 26, "Chemistry": 30, "Biology": 20 }
+    }
+  ]
+}

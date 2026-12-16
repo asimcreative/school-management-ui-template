@@ -1,0 +1,10 @@
+[
+  { "date": "2026-12-17", "title": "Science exhibition (Classes 6 to 10)", "type": "event" },
+  { "date": "2026-12-18", "title": "Parent-teacher meeting and mid-term result day", "type": "meeting" },
+  { "date": "2026-12-18", "title": "Last date to pay December fee", "type": "fee" },
+  { "date": "2026-12-21", "title": "Winter vacation begins", "type": "holiday" },
+  { "date": "2026-12-25", "title": "Quaid-e-Azam Day", "type": "holiday" },
+  { "date": "2027-01-04", "title": "School reopens after winter vacation", "type": "event" },
+  { "date": "2027-01-18", "title": "Send-up examinations for Class 10 begin", "type": "exam" },
+  { "date": "2027-02-05", "title": "Kashmir Solidarity Day", "type": "holiday" }
+]

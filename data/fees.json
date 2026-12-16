@@ -1,0 +1,3574 @@
+{
+  "months": [
+    "2026-11",
+    "2026-12"
+  ],
+  "history": [
+    { "month": "2026-07", "billed": 742600, "collected": 701300 },
+    { "month": "2026-08", "billed": 761900, "collected": 735200 },
+    { "month": "2026-09", "billed": 761900, "collected": 748800 },
+    { "month": "2026-10", "billed": 758400, "collected": 719600 }
+  ],
+  "vouchers": [
+    {
+      "id": "FV-2611-1001",
+      "studentId": "S-1001",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1002",
+      "studentId": "S-1002",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1003",
+      "studentId": "S-1003",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1004",
+      "studentId": "S-1004",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1005",
+      "studentId": "S-1005",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1006",
+      "studentId": "S-1006",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1007",
+      "studentId": "S-1007",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1008",
+      "studentId": "S-1008",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1009",
+      "studentId": "S-1009",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-18",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1010",
+      "studentId": "S-1010",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1011",
+      "studentId": "S-1011",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1012",
+      "studentId": "S-1012",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1013",
+      "studentId": "S-1013",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1014",
+      "studentId": "S-1014",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1015",
+      "studentId": "S-1015",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1016",
+      "studentId": "S-1016",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1017",
+      "studentId": "S-1017",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1018",
+      "studentId": "S-1018",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1019",
+      "studentId": "S-1019",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1020",
+      "studentId": "S-1020",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1021",
+      "studentId": "S-1021",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-15",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1022",
+      "studentId": "S-1022",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1023",
+      "studentId": "S-1023",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1024",
+      "studentId": "S-1024",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1025",
+      "studentId": "S-1025",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1026",
+      "studentId": "S-1026",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1027",
+      "studentId": "S-1027",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1028",
+      "studentId": "S-1028",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-14",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1029",
+      "studentId": "S-1029",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1030",
+      "studentId": "S-1030",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1031",
+      "studentId": "S-1031",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1032",
+      "studentId": "S-1032",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1033",
+      "studentId": "S-1033",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1034",
+      "studentId": "S-1034",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1035",
+      "studentId": "S-1035",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1036",
+      "studentId": "S-1036",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1037",
+      "studentId": "S-1037",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1038",
+      "studentId": "S-1038",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-17",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1039",
+      "studentId": "S-1039",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-11-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1040",
+      "studentId": "S-1040",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-05",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1041",
+      "studentId": "S-1041",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1042",
+      "studentId": "S-1042",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1043",
+      "studentId": "S-1043",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1044",
+      "studentId": "S-1044",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-24",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1045",
+      "studentId": "S-1045",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1046",
+      "studentId": "S-1046",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-15",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1047",
+      "studentId": "S-1047",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1048",
+      "studentId": "S-1048",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1049",
+      "studentId": "S-1049",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1050",
+      "studentId": "S-1050",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1051",
+      "studentId": "S-1051",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-12",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1052",
+      "studentId": "S-1052",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1053",
+      "studentId": "S-1053",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-25",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1054",
+      "studentId": "S-1054",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-11-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1055",
+      "studentId": "S-1055",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1056",
+      "studentId": "S-1056",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1057",
+      "studentId": "S-1057",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1058",
+      "studentId": "S-1058",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1059",
+      "studentId": "S-1059",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1060",
+      "studentId": "S-1060",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1061",
+      "studentId": "S-1061",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1062",
+      "studentId": "S-1062",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-16",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1063",
+      "studentId": "S-1063",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1064",
+      "studentId": "S-1064",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1065",
+      "studentId": "S-1065",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1066",
+      "studentId": "S-1066",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1067",
+      "studentId": "S-1067",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1068",
+      "studentId": "S-1068",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1069",
+      "studentId": "S-1069",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-24",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1070",
+      "studentId": "S-1070",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1071",
+      "studentId": "S-1071",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1072",
+      "studentId": "S-1072",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1073",
+      "studentId": "S-1073",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1074",
+      "studentId": "S-1074",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1075",
+      "studentId": "S-1075",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1076",
+      "studentId": "S-1076",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1077",
+      "studentId": "S-1077",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1078",
+      "studentId": "S-1078",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1079",
+      "studentId": "S-1079",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1080",
+      "studentId": "S-1080",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1081",
+      "studentId": "S-1081",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1082",
+      "studentId": "S-1082",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1083",
+      "studentId": "S-1083",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1084",
+      "studentId": "S-1084",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 800 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1085",
+      "studentId": "S-1085",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1086",
+      "studentId": "S-1086",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1087",
+      "studentId": "S-1087",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1088",
+      "studentId": "S-1088",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1089",
+      "studentId": "S-1089",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-03",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1090",
+      "studentId": "S-1090",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1091",
+      "studentId": "S-1091",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1092",
+      "studentId": "S-1092",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1093",
+      "studentId": "S-1093",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-18",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1094",
+      "studentId": "S-1094",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-15",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1095",
+      "studentId": "S-1095",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1096",
+      "studentId": "S-1096",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1097",
+      "studentId": "S-1097",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-02",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1098",
+      "studentId": "S-1098",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1099",
+      "studentId": "S-1099",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1100",
+      "studentId": "S-1100",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-06",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1101",
+      "studentId": "S-1101",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-11-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1102",
+      "studentId": "S-1102",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1103",
+      "studentId": "S-1103",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-03",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1104",
+      "studentId": "S-1104",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-22",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2611-1105",
+      "studentId": "S-1105",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-18",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2611-1106",
+      "studentId": "S-1106",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2611-1107",
+      "studentId": "S-1107",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2611-1108",
+      "studentId": "S-1108",
+      "month": "2026-11",
+      "issueDate": "2026-11-01",
+      "dueDate": "2026-11-10",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Mid-term exam fee", "amount": 1200 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-11-04",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1001",
+      "studentId": "S-1001",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-16",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1002",
+      "studentId": "S-1002",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-12-13",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1003",
+      "studentId": "S-1003",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1004",
+      "studentId": "S-1004",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1005",
+      "studentId": "S-1005",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1006",
+      "studentId": "S-1006",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-10",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1007",
+      "studentId": "S-1007",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-15",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1008",
+      "studentId": "S-1008",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1009",
+      "studentId": "S-1009",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-04",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1010",
+      "studentId": "S-1010",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1011",
+      "studentId": "S-1011",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-12",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1012",
+      "studentId": "S-1012",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 4500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1013",
+      "studentId": "S-1013",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-02",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1014",
+      "studentId": "S-1014",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1015",
+      "studentId": "S-1015",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-13",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1016",
+      "studentId": "S-1016",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1018",
+      "studentId": "S-1018",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-02",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1019",
+      "studentId": "S-1019",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1020",
+      "studentId": "S-1020",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1021",
+      "studentId": "S-1021",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-14",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1022",
+      "studentId": "S-1022",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1023",
+      "studentId": "S-1023",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1024",
+      "studentId": "S-1024",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1025",
+      "studentId": "S-1025",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-13",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1026",
+      "studentId": "S-1026",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1027",
+      "studentId": "S-1027",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1028",
+      "studentId": "S-1028",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1029",
+      "studentId": "S-1029",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1030",
+      "studentId": "S-1030",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5000 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-02",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1031",
+      "studentId": "S-1031",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1032",
+      "studentId": "S-1032",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-06",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1033",
+      "studentId": "S-1033",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-12-14",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1034",
+      "studentId": "S-1034",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-12-09",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1035",
+      "studentId": "S-1035",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-05",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1036",
+      "studentId": "S-1036",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-12-10",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1037",
+      "studentId": "S-1037",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-11",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1038",
+      "studentId": "S-1038",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1039",
+      "studentId": "S-1039",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": "2026-12-05",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1040",
+      "studentId": "S-1040",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1041",
+      "studentId": "S-1041",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1042",
+      "studentId": "S-1042",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1043",
+      "studentId": "S-1043",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1044",
+      "studentId": "S-1044",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1045",
+      "studentId": "S-1045",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1046",
+      "studentId": "S-1046",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-04",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1047",
+      "studentId": "S-1047",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1048",
+      "studentId": "S-1048",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 5500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1049",
+      "studentId": "S-1049",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1050",
+      "studentId": "S-1050",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1051",
+      "studentId": "S-1051",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-07",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1053",
+      "studentId": "S-1053",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-13",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1054",
+      "studentId": "S-1054",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1055",
+      "studentId": "S-1055",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1056",
+      "studentId": "S-1056",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-02",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1057",
+      "studentId": "S-1057",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1058",
+      "studentId": "S-1058",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1059",
+      "studentId": "S-1059",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1060",
+      "studentId": "S-1060",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1061",
+      "studentId": "S-1061",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1062",
+      "studentId": "S-1062",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1063",
+      "studentId": "S-1063",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1064",
+      "studentId": "S-1064",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1065",
+      "studentId": "S-1065",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-02",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1066",
+      "studentId": "S-1066",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-11",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1067",
+      "studentId": "S-1067",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1068",
+      "studentId": "S-1068",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1069",
+      "studentId": "S-1069",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1070",
+      "studentId": "S-1070",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1071",
+      "studentId": "S-1071",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1072",
+      "studentId": "S-1072",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Merit scholarship",
+      "discountPercent": 50,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1073",
+      "studentId": "S-1073",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1074",
+      "studentId": "S-1074",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1075",
+      "studentId": "S-1075",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-12-13",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1076",
+      "studentId": "S-1076",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1077",
+      "studentId": "S-1077",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-12-12",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1078",
+      "studentId": "S-1078",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-12-02",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1079",
+      "studentId": "S-1079",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1080",
+      "studentId": "S-1080",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-05",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1081",
+      "studentId": "S-1081",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-03",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1082",
+      "studentId": "S-1082",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-14",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1083",
+      "studentId": "S-1083",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1084",
+      "studentId": "S-1084",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 6500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-16",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1085",
+      "studentId": "S-1085",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-03",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1086",
+      "studentId": "S-1086",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1087",
+      "studentId": "S-1087",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1088",
+      "studentId": "S-1088",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-16",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1090",
+      "studentId": "S-1090",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-15",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1091",
+      "studentId": "S-1091",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-05",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1092",
+      "studentId": "S-1092",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1093",
+      "studentId": "S-1093",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-04",
+      "paidVia": "Online transfer"
+    },
+    {
+      "id": "FV-2612-1094",
+      "studentId": "S-1094",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-10",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1095",
+      "studentId": "S-1095",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-14",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1096",
+      "studentId": "S-1096",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-10",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1097",
+      "studentId": "S-1097",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1098",
+      "studentId": "S-1098",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1099",
+      "studentId": "S-1099",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-09",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1100",
+      "studentId": "S-1100",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-14",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1101",
+      "studentId": "S-1101",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "Sibling discount",
+      "discountPercent": 10,
+      "discount": 0,
+      "paidOn": "2026-12-08",
+      "paidVia": "School counter"
+    },
+    {
+      "id": "FV-2612-1102",
+      "studentId": "S-1102",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1103",
+      "studentId": "S-1103",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1104",
+      "studentId": "S-1104",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-10",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1105",
+      "studentId": "S-1105",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-07",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1106",
+      "studentId": "S-1106",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": null,
+      "paidVia": null
+    },
+    {
+      "id": "FV-2612-1107",
+      "studentId": "S-1107",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Transport", "amount": 3000 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-14",
+      "paidVia": "Bank"
+    },
+    {
+      "id": "FV-2612-1108",
+      "studentId": "S-1108",
+      "month": "2026-12",
+      "issueDate": "2026-12-01",
+      "dueDate": "2026-12-18",
+      "items": [
+        { "type": "tuition", "label": "Tuition fee", "amount": 7500 },
+        { "type": "other", "label": "Computer lab", "amount": 500 },
+        { "type": "other", "label": "Science practical fund", "amount": 700 }
+      ],
+      "discountLabel": "",
+      "discountPercent": 0,
+      "discount": 0,
+      "paidOn": "2026-12-14",
+      "paidVia": "Online transfer"
+    }
+  ]
+}

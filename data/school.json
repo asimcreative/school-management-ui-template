@@ -1,0 +1,31 @@
+{
+  "name": "Roshan Grammar School",
+  "shortName": "RGS",
+  "campus": "Gulshan Campus",
+  "address": "Plot 0, Block 5, Gulshan-e-Iqbal, Karachi",
+  "phone": "021 0000000",
+  "email": "office@example.com",
+  "session": "2026-27",
+  "today": "2026-12-16",
+  "weekends": [0, 6],
+  "holidays": [
+    { "from": "2026-12-21", "to": "2027-01-01", "name": "Winter vacation" },
+    { "from": "2027-02-05", "to": "2027-02-05", "name": "Kashmir Solidarity Day" }
+  ],
+  "attendanceThreshold": 75,
+  "feePolicy": {
+    "graceDays": 0,
+    "lateFeeFlat": 200,
+    "lateFeePerDay": 20,
+    "lateFeeCap": 1000
+  },
+  "bank": {
+    "name": "Demo Bank Limited",
+    "branch": "Gulshan-e-Iqbal Branch, Karachi",
+    "branchCode": "0000",
+    "accountTitle": "Roshan Grammar School",
+    "accountNo": "0000-00000000-01"
+  },
+  "principal": "Mrs. Shaheen Akhtar",
+  "user": { "name": "Adeel Ahmed", "role": "Admin office" }
+}
