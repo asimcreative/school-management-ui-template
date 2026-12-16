@@ -1829,3 +1829,56 @@ textarea {
 #result-summary > p {
   margin-top: 8px;
 }
+
+.register-title,
+.alert-title {
+  font-size: 1.0625rem;
+}
+
+.mini-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin-top: 10px;
+}
+
+.mini-stats dt {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.mini-stats dd {
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.key-row {
+  display: grid;
+  gap: 6px;
+  font-size: 0.8125rem;
+}
+
+.register-wrap {
+  max-height: 70vh;
+}
+
+.register tfoot td,
+.register tfoot th {
+  padding: 6px 2px;
+  background: var(--surface-2);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.register .name-col a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register .name-col small {
+  margin-right: 6px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attendance register: daily class attendance | School Admin</title>
+  <meta name="description" content="Monthly class attendance register with present, absent, late and leave marks, totals, daily percentages and students below the 75% rule. Saved in the browser.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Muhammad Asim Saleem">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://asimcreative.github.io/school-management-ui-template/attendance.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/print.css">
+  <script src="assets/js/theme-init.js"></script>
+  <script type="module" src="assets/js/pages/attendance.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="brand">
+        <a class="brand-link" href="index.html">
+          <img src="assets/img/favicon.svg" alt="" width="36" height="36">
+          <span><strong>Roshan Grammar</strong><small>School admin</small></span>
+        </a>
+        <button type="button" class="icon-button sidebar-close" data-action="close-nav" aria-label="Close menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-x"></use></svg></button>
+      </div>
+      <nav class="nav" aria-label="Main">
+        <p class="nav-heading" id="nav-overview">Overview</p>
+        <ul class="nav-list" aria-labelledby="nav-overview">
+            <li><a href="index.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-home"></use></svg><span>Dashboard</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-students">Students</p>
+        <ul class="nav-list" aria-labelledby="nav-students">
+            <li><a href="students.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-users"></use></svg><span>Students</span></a></li>
+            <li><a href="attendance.html" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-calendar"></use></svg><span>Attendance</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-finance">Finance</p>
+        <ul class="nav-list" aria-labelledby="nav-finance">
+            <li><a href="fees.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-receipt"></use></svg><span>Fee vouchers</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-academics">Academics</p>
+        <ul class="nav-list" aria-labelledby="nav-academics">
+            <li><a href="results.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-award"></use></svg><span>Exam results</span></a></li>
+            <li><a href="timetable.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-clock"></use></svg><span>Timetable</span></a></li>
+            <li><a href="teachers.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-briefcase"></use></svg><span>Teachers</span></a></li>
+        </ul>
+        <p class="nav-heading" id="nav-pages">Pages</p>
+        <ul class="nav-list" aria-labelledby="nav-pages">
+            <li><a href="404.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-alert"></use></svg><span>Error 404</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-card">
+        <p><strong>Session 2026-27</strong></p>
+        <p>Free school management UI template in plain HTML, CSS and JavaScript.</p>
+        <p><a href="https://github.com/asimcreative/school-management-ui-template">Get the source</a></p>
+      </div>
+    </aside>
+    <div class="backdrop" data-action="close-nav"></div>
+    <div class="main-col">
+      <header class="topbar">
+        <button type="button" class="icon-button menu-button" data-action="open-nav" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg></button>
+        <form class="top-search" action="students.html" role="search">
+          <label class="visually-hidden" for="top-search">Search students</label>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-search"></use></svg>
+          <input id="top-search" name="q" type="search" placeholder="Search students by name or admission no" autocomplete="off">
+          <button type="submit" class="visually-hidden">Search</button>
+        </form>
+        <div class="topbar-end">
+          <button type="button" class="icon-button theme-toggle" data-action="toggle-theme" aria-pressed="false" aria-label="Dark theme"><svg class="icon i-sun" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-sun"></use></svg><svg class="icon i-moon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg></button>
+          <div class="top-user">
+            <span class="avatar" aria-hidden="true">AA</span>
+            <span class="top-user-text"><strong>Adeel Ahmed</strong><small>Admin office</small></span>
+          </div>
+        </div>
+      </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="page-header">
+          <div>
+            <h1>Attendance register</h1>
+            <p id="att-subtitle">Mark daily attendance for a class</p>
+          </div>
+          <div class="actions no-print">
+            <button type="button" class="btn" data-action="print"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-print"></use></svg>Print register</button>
+          </div>
+        </div>
+
+        <section class="card card-flush" aria-labelledby="register-title">
+          <div class="card-body toolbar no-print" id="register-form" role="group" aria-label="Register options">
+            <div class="field">
+              <label for="r-class">Class</label>
+              <select class="select" id="r-class" name="class"></select>
+            </div>
+            <div class="field">
+              <label for="r-month">Month</label>
+              <select class="select" id="r-month" name="month"></select>
+            </div>
+            <button type="button" class="btn" id="mark-all">Mark all present today</button>
+            <button type="button" class="btn" id="clear-changes">Clear my changes</button>
+          </div>
+          <div class="card-body">
+            <h2 class="register-title" id="register-title">Register</h2>
+            <dl class="mini-stats" id="register-stats"></dl>
+          </div>
+          <div class="card-body key-row">
+            <p class="key"><span><b class="k-p">P</b>Present</span><span><b class="k-l">L</b>Late (counts as present)</span><span><b class="k-a">A</b>Absent</span><span><b class="k-lv">LV</b>Leave (not counted)</span></p>
+            <p class="muted no-print" id="register-help">Select a cell to change it: P, A, L, LV, then empty. Use the arrow keys to move between cells. Changes are saved in this browser.</p>
+          </div>
+          <div class="table-wrap register-wrap">
+            <table class="register" id="register" aria-describedby="register-help">
+              <caption class="visually-hidden" id="register-caption">Attendance register</caption>
+              <thead id="register-head"></thead>
+              <tbody id="register-body"></tbody>
+              <tfoot id="register-foot"></tfoot>
+            </table>
+          </div>
+          <p class="visually-hidden" id="register-live" aria-live="polite"></p>
+        </section>
+
+        <section class="alert alert-danger section-gap" id="low-attendance" aria-labelledby="low-title" hidden>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-alert"></use></svg>
+          <div>
+            <h2 class="alert-title" id="low-title">Below the attendance rule</h2>
+            <ul id="low-list"></ul>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <p>&copy; <span data-year>2026</span> Roshan Grammar School demo. All names and figures are fictional.</p>
+        <p>Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a> &middot; <a href="https://github.com/asimcreative/school-management-ui-template">Source on GitHub</a></p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
