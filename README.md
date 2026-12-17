@@ -1,6 +1,10 @@
-# School Management System UI Template (HTML, CSS, JavaScript)
+# School Management System UI Template: free HTML, CSS and JavaScript school admin dashboard
 
-A free **school management system admin template** in plain HTML, modern CSS and vanilla JavaScript, made for Pakistani schools: dashboard, student list and profiles, a monthly attendance register, **fee vouchers in PKR with a printable three-copy bank challan**, exam result sheets with **A1 to F grades and class positions**, printable report cards, a weekly **timetable with teacher clash detection**, and a teachers directory. Light and dark themes, no frameworks, no CDN, no build step.
+School Management System UI Template is a free, open-source **school management system admin template** in plain HTML, modern CSS and vanilla JavaScript for Pakistani schools and the developers who build for them, built by [Muhammad Asim Saleem](https://www.asimsaleem.dev). It covers the dashboard, student list and profiles, a monthly attendance register, **fee vouchers in PKR with a printable three-copy bank challan**, exam result sheets with **A1 to F grades and class positions**, printable report cards, a weekly **timetable with teacher clash detection** and a teachers directory.
+
+**Live demo:** <https://asimcreative.github.io/school-management-ui-template/>
+
+**Get it:** `git clone https://github.com/asimcreative/school-management-ui-template.git` then `npm start`.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f766e.svg)](LICENSE)
 ![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20dependencies-0-157f3b.svg)
@@ -8,7 +12,7 @@ A free **school management system admin template** in plain HTML, modern CSS and
 ![Made for Pakistan](https://img.shields.io/badge/made%20for-Pakistani%20schools-01411c.svg)
 [![CI](https://github.com/asimcreative/school-management-ui-template/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/school-management-ui-template/actions/workflows/ci.yml)
 
-**Live demo:** <https://asimcreative.github.io/school-management-ui-template/>
+Light and dark themes, no frameworks, no CDN, no build step.
 
 ![School admin dashboard in dark mode with student, teacher, attendance and fee collection figures and a monthly fee collection chart](assets/img/og-image.png)
 
@@ -165,22 +169,28 @@ npm test
 
 ## FAQ
 
-**Is this a full school management system?**
+### Is this a full school management system?
+
 No. It is the front end (UI) only, with demo data in JSON. Connect it to your own backend (Laravel, Node, Django, plain PHP) by replacing the `fetch` calls in `assets/js/data.js`.
 
-**Can I use it for a real school or a client project?**
+### Can I use it for a real school or a client project?
+
 Yes. It is MIT licensed, so you can use it in free and paid projects.
 
-**Does it work without internet?**
+### Does it work without internet?
+
 Yes. There are no CDNs, web fonts or trackers. Everything loads from the repository.
 
-**Can I change the grading scale or pass marks?**
+### Can I change the grading scale or pass marks?
+
 Yes. `GRADE_SCALE` and `PASS_PERCENT` are at the top of `assets/js/lib/grades.js`, and `resultFor()` accepts a custom scale and pass percentage.
 
-**How do I print a fee challan?**
+### How do I print a fee challan?
+
 Open a voucher from **Fee vouchers**, select **Challan** and press **Print challan**. It prints bank, school and student copies on one landscape A4 sheet.
 
-**Where are attendance marks and payments saved?**
+### Where are attendance marks and payments saved?
+
 In your browser's `localStorage`, for the demo. Use "Clear my changes" or "Undo my changes" to reset.
 
 ## Browser support

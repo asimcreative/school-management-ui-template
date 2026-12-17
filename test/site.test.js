@@ -115,12 +115,16 @@ test('nothing is loaded from another origin', () => {
   assert.deepEqual(problems, []);
 });
 
-test('absolute links only point to the author site and the source repository', () => {
+test('absolute links only point to the author site and profiles, the source repository and structured data', () => {
   const allowed = [
     /^https:\/\/www\.asimsaleem\.dev\/?$/,
     /^https:\/\/github\.com\/asimcreative\/school-management-ui-template\/?$/,
     /^https:\/\/asimcreative\.github\.io\/school-management-ui-template\//,
     /^http:\/\/www\.w3\.org\/2000\/svg/,
+    /^https:\/\/schema\.org$/,
+    /^https:\/\/opensource\.org\/licenses\/MIT$/,
+    /^https:\/\/github\.com\/asimcreative$/,
+    /^https:\/\/www\.linkedin\.com\/in\/asimcreative$/,
   ];
   for (const file of htmlFiles) {
     for (const url of read(file).match(/https?:\/\/[^\s"'<>)%]+/g) || []) {
