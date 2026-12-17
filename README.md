@@ -165,23 +165,17 @@ npm test
 
 ## FAQ
 
-**Is this a full school management system?**
-No. It is the front end (UI) only, with demo data in JSON. Connect it to your own backend (Laravel, Node, Django, plain PHP) by replacing the `fetch` calls in `assets/js/data.js`.
+**Is this a full school management system?** No. It is the front end (UI) only, with demo data in JSON. Connect it to your own backend (Laravel, Node, Django, plain PHP) by replacing the `fetch` calls in `assets/js/data.js`.
 
-**Can I use it for a real school or a client project?**
-Yes. It is MIT licensed, so you can use it in free and paid projects.
+**Can I use it for a real school or a client project?** Yes. It is MIT licensed, so you can use it in free and paid projects.
 
-**Does it work without internet?**
-Yes. There are no CDNs, web fonts or trackers. Everything loads from the repository.
+**Does it work without internet?** Yes. There are no CDNs, web fonts or trackers. Everything loads from the repository.
 
-**Can I change the grading scale or pass marks?**
-Yes. `GRADE_SCALE` and `PASS_PERCENT` are at the top of `assets/js/lib/grades.js`, and `resultFor()` accepts a custom scale and pass percentage.
+**Can I change the grading scale or pass marks?** Yes. `GRADE_SCALE` and `PASS_PERCENT` are at the top of `assets/js/lib/grades.js`, and `resultFor()` accepts a custom scale and pass percentage.
 
-**How do I print a fee challan?**
-Open a voucher from **Fee vouchers**, select **Challan** and press **Print challan**. It prints bank, school and student copies on one landscape A4 sheet.
+**How do I print a fee challan?** Open a voucher from **Fee vouchers**, select **Challan** and press **Print challan**. It prints bank, school and student copies on one landscape A4 sheet.
 
-**Where are attendance marks and payments saved?**
-In your browser's `localStorage`, for the demo. Use "Clear my changes" or "Undo my changes" to reset.
+**Where are attendance marks and payments saved?** In your browser's `localStorage`, for the demo. Use "Clear my changes" or "Undo my changes" to reset.
 
 ## Browser support
 
