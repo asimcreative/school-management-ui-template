@@ -5,8 +5,8 @@ A free **school management system admin template** in plain HTML, modern CSS and
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f766e.svg)](LICENSE)
 ![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20dependencies-0-157f3b.svg)
 ![HTML CSS JS](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20JS-0b6aa2.svg)
-![Tests: node --test](https://img.shields.io/badge/tests-node%20--test-b45309.svg)
 ![Made for Pakistan](https://img.shields.io/badge/made%20for-Pakistani%20schools-01411c.svg)
+[![CI](https://github.com/asimcreative/school-management-ui-template/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/school-management-ui-template/actions/workflows/ci.yml)
 
 **Live demo:** <https://asimcreative.github.io/school-management-ui-template/>
 
@@ -48,7 +48,7 @@ cd school-management-ui-template
 npm start
 ```
 
-Open <http://127.0.0.1:8080/>. `npm start` runs a tiny static server (`scripts/serve.mjs`, Node 18+, no dependencies) that also serves `404.html` for unknown paths, like GitHub Pages does. Use `PORT=5000 npm start` for another port.
+Open <http://127.0.0.1:8080/>. `npm start` runs a tiny static server (`scripts/serve.mjs`, no dependencies) that also serves `404.html` for unknown paths, like GitHub Pages does. Use `PORT=5000 npm start` for another port.
 
 Any static server works (`python -m http.server`, VS Code Live Server, nginx, Apache in Laragon or XAMPP). Opening the files straight from disk (`file://`) will not load the data, because browsers block ES modules and `fetch()` there. The page tells you so.
 
