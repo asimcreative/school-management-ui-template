@@ -19,6 +19,81 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="School admin dashboard with student, attendance and fee collection figures">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "School Management System UI Template",
+  "url": "https://asimcreative.github.io/school-management-ui-template/",
+  "description": "Free, open-source school management system UI template in plain HTML, CSS and JavaScript: dashboard, students, attendance register, PKR fee vouchers with printable bank challan, exam results, report cards, timetable with clash detection and teachers.",
+  "image": "https://asimcreative.github.io/school-management-ui-template/assets/img/og-image.png",
+  "codeRepository": "https://github.com/asimcreative/school-management-ui-template",
+  "programmingLanguage": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev",
+    "sameAs": [
+      "https://github.com/asimcreative",
+      "https://www.linkedin.com/in/asimcreative"
+    ]
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this a full school management system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is the front end (UI) only, with demo data in JSON files. Connect it to your own backend, such as Laravel, Node, Django or plain PHP, by replacing the fetch calls in assets/js/data.js."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it for a real school or a client project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is MIT licensed, so you can use it in free and paid projects."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work without internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. There are no CDNs, web fonts or trackers. Everything loads from the repository."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I print a fee challan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open a voucher from Fee vouchers, select Challan and press Print challan. It prints bank, school and student copies on one landscape A4 sheet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are attendance marks and payments saved?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In your browser's localStorage, for the demo. Use Clear my changes or Undo my changes to reset."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/app.css">
   <link rel="stylesheet" href="assets/css/print.css">
@@ -165,6 +240,36 @@
             <ul class="list-rows" id="events"></ul>
           </section>
         </div>
+
+        <section class="card section-gap about-template" aria-labelledby="about-title">
+          <div class="card-header">
+            <h2 id="about-title">About this template</h2>
+          </div>
+          <p class="about-text">This is a free, open-source school management system UI template in plain HTML, CSS and JavaScript, built by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a> for Pakistani schools. It covers the dashboard, students, attendance register, PKR fee vouchers with a printable bank challan, exam results, report cards, timetable with clash checks and teachers. The school and every name and figure are fictional. Get the code on <a href="https://github.com/asimcreative/school-management-ui-template">GitHub</a>.</p>
+          <h2 class="faq-title" id="faq-title">Frequently asked questions</h2>
+          <div class="faq-list">
+              <div class="faq-item">
+                <h3>Is this a full school management system?</h3>
+                <p>No. It is the front end (UI) only, with demo data in JSON files. Connect it to your own backend, such as Laravel, Node, Django or plain PHP, by replacing the fetch calls in <code>assets/js/data.js</code>.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Can I use it for a real school or a client project?</h3>
+                <p>Yes. It is MIT licensed, so you can use it in free and paid projects.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Does it work without internet?</h3>
+                <p>Yes. There are no CDNs, web fonts or trackers. Everything loads from the repository.</p>
+              </div>
+              <div class="faq-item">
+                <h3>How do I print a fee challan?</h3>
+                <p>Open a voucher from Fee vouchers, select Challan and press Print challan. It prints bank, school and student copies on one landscape A4 sheet.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Where are attendance marks and payments saved?</h3>
+                <p>In your browser's <code>localStorage</code>, for the demo. Use Clear my changes or Undo my changes to reset.</p>
+              </div>
+          </div>
+        </section>
       </main>
       <footer class="site-footer">
         <p>&copy; <span data-year>2026</span> Roshan Grammar School demo. All names and figures are fictional.</p>
