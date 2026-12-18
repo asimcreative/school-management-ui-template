@@ -1,4 +1,4 @@
-// Client-side list helpers: search, filter, sort and paginate plain arrays.
+// Client-side list helpers: search, filter, sort, paginate and export plain arrays.
 
 export function normalize(value) {
   return String(value ?? '')
@@ -74,4 +74,19 @@ export function pageList(current, pages, around = 1) {
     else if (list[list.length - 1] !== null) list.push(null);
   }
   return list;
+}
+
+// Spreadsheet apps run a cell that starts with =, +, -, @, tab or carriage
+// return as a formula, so a name typed as "=HYPERLINK(...)" would run when the
+// CSV is opened. Such cells get a leading apostrophe, except signed values
+// that are clearly just numbers ("-500", "+92 300 0000000").
+export function csvCell(value) {
+  let text = String(value ?? '');
+  if (/^[=@\t\r]/.test(text) || (/^[+-]/.test(text) && !/^[+-][\d\s().-]*$/.test(text))) text = `'${text}`;
+  return `"${text.replace(/"/g, '""')}"`;
+}
+
+// CSV text (CRLF line endings, every cell quoted) for a header row and data rows.
+export function toCsv(rows) {
+  return rows.map((row) => row.map(csvCell).join(',')).join('\r\n');
 }

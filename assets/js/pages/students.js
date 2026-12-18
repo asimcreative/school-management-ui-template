@@ -1,7 +1,7 @@
 import { badge, initSortHeaders, renderPagination, fillSelect, readParams, writeParams } from '../app.js';
 import { loadAll, showLoadError, todayOf, classLabel, withSavedPayments } from '../data.js';
 import { escapeHtml, initials } from '../lib/format.js';
-import { search, filterBy, sortBy, paginate } from '../lib/table.js';
+import { search, filterBy, sortBy, paginate, toCsv } from '../lib/table.js';
 import { voucherStatus } from '../lib/fees.js';
 
 const $ = (id) => document.getElementById(id);
@@ -79,9 +79,8 @@ async function init() {
 
   $('export-csv').addEventListener('click', () => {
     const header = ['Admission no', 'Name', 'Class', 'Roll no', 'Father name', 'Guardian phone', 'Fee status', 'Status'];
-    const cell = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
-    const lines = [header, ...current.map((s) => [s.admissionNo, s.name, s.classLabel, s.rollNo, s.fatherName, s.guardianPhone, s.feeStatus, s.status])].map((r) => r.map(cell).join(','));
-    const url = URL.createObjectURL(new Blob([`﻿${lines.join('\r\n')}`], { type: 'text/csv;charset=utf-8' }));
+    const csv = toCsv([header, ...current.map((s) => [s.admissionNo, s.name, s.classLabel, s.rollNo, s.fatherName, s.guardianPhone, s.feeStatus, s.status])]);
+    const url = URL.createObjectURL(new Blob([`﻿${csv}`], { type: 'text/csv;charset=utf-8' }));
     const link = Object.assign(document.createElement('a'), { href: url, download: 'students.csv' });
     document.body.append(link);
     link.click();

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalize, search, filterBy, sortBy, paginate, pageList, compareValues } from '../assets/js/lib/table.js';
+import { normalize, search, filterBy, sortBy, paginate, pageList, compareValues, csvCell, toCsv } from '../assets/js/lib/table.js';
 
 const rows = [
   { id: 'S-3', name: 'Zainab Qureshi', klass: '5', section: 'A', roll: 12, fee: 4500 },
@@ -56,4 +56,20 @@ test('pageList inserts gaps', () => {
   assert.deepEqual(pageList(5, 10), [1, null, 4, 5, 6, null, 10]);
   assert.deepEqual(pageList(10, 10), [1, null, 9, 10]);
   assert.deepEqual(pageList(2, 3), [1, 2, 3]);
+});
+
+test('csvCell quotes cells and defuses spreadsheet formulas', () => {
+  assert.equal(csvCell('Ali "Shah"'), '"Ali ""Shah"""');
+  assert.equal(csvCell(null), '""');
+  assert.equal(csvCell('=HYPERLINK("http://x","y")'), `"'=HYPERLINK(""http://x"",""y"")"`);
+  assert.equal(csvCell('@SUM(A1)'), `"'@SUM(A1)"`);
+  assert.equal(csvCell('-2+3+cmd'), `"'-2+3+cmd"`);
+  assert.equal(csvCell('\t=1'), `"'\t=1"`);
+  assert.equal(csvCell('+92 300 0000000'), '"+92 300 0000000"');
+  assert.equal(csvCell('-500'), '"-500"');
+  assert.equal(csvCell(12), '"12"');
+});
+
+test('toCsv joins rows with CRLF', () => {
+  assert.equal(toCsv([['a', 'b'], ['=1', 2]]), `"a","b"\r\n"'=1","2"`);
 });
