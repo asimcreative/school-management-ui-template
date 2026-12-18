@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Security
+
+- Students CSV download: cells that start with `=`, `+`, `-`, `@`, a tab or a carriage return get a leading apostrophe, so a name such as `=HYPERLINK(...)` is not run as a formula when the file is opened in Excel, LibreOffice or Google Sheets. Phone numbers and plain negative numbers are left as they are. The CSV code moved to `csvCell()` and `toCsv()` in `assets/js/lib/table.js`, with unit tests.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
