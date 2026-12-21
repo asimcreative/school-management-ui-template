@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## Unreleased
 
+### Fixed
+
+- Attendance register: the month list was empty and the register stayed blank from January to July, because the session was taken to start in August of the current calendar year. With `"today": null` in `data/school.json` (the real date) the page would have stopped working every new year. The list now starts in August of the previous year for those months.
+
 ### Security
 
 - Students CSV download: cells that start with `=`, `+`, `-`, `@`, a tab or a carriage return get a leading apostrophe, so a name such as `=HYPERLINK(...)` is not run as a formula when the file is opened in Excel, LibreOffice or Google Sheets. Phone numbers and plain negative numbers are left as they are. The CSV code moved to `csvCell()` and `toCsv()` in `assets/js/lib/table.js`, with unit tests.
