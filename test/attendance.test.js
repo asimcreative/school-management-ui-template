@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  statusLabel, nextStatus, schoolDays, hashString, demoStatus,
+  statusLabel, nextStatus, schoolDays, sessionMonths, hashString, demoStatus,
   buildRegister, attendanceStats, dayTotals, belowThreshold,
 } from '../assets/js/lib/attendance.js';
 
@@ -25,6 +25,14 @@ test('schoolDays skips Sundays and holidays', () => {
   assert.equal(december[0], '2026-12-01');
   const fiveDay = schoolDays(2026, 2, { weekends: [0, 6] });
   assert.equal(fiveDay.length, 20);
+});
+
+test('sessionMonths runs from August into the next calendar year', () => {
+  assert.deepEqual(sessionMonths('2026-12-16'), ['2026-08', '2026-09', '2026-10', '2026-11', '2026-12']);
+  assert.deepEqual(sessionMonths('2026-08-01'), ['2026-08']);
+  assert.deepEqual(sessionMonths('2027-02-10'), ['2026-08', '2026-09', '2026-10', '2026-11', '2026-12', '2027-01', '2027-02']);
+  assert.equal(sessionMonths('2027-07-31').length, 12);
+  assert.deepEqual(sessionMonths('2027-05-02', 4), ['2027-04', '2027-05']);
 });
 
 test('demo statuses are stable and mostly present', () => {

@@ -36,6 +36,26 @@ export function schoolDays(year, month, { weekends = [0], holidays = [] } = {}) 
   return days;
 }
 
+// Months ("YYYY-MM") of the school session from its first month up to the month
+// of `until`. A session that starts in August runs into the next calendar year,
+// so in February the list starts in August of the year before.
+export function sessionMonths(until, firstMonth = 8) {
+  let [year, month] = until.split('-').map(Number);
+  const last = `${year}-${pad(month)}`;
+  if (month < firstMonth) year -= 1;
+  month = firstMonth;
+  const months = [];
+  for (let key = `${year}-${pad(month)}`; key <= last; key = `${year}-${pad(month)}`) {
+    months.push(key);
+    month += 1;
+    if (month > 12) {
+      month = 1;
+      year += 1;
+    }
+  }
+  return months;
+}
+
 // FNV-1a: small, fast and stable, so the demo register looks the same on every load.
 export function hashString(text) {
   let hash = 0x811c9dc5;

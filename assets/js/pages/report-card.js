@@ -2,7 +2,7 @@ import { badge, fillSelect } from '../app.js';
 import { loadAll, showLoadError, todayOf, holidayDates, classLabel, store } from '../data.js';
 import { escapeHtml, formatDate, formatPercent } from '../lib/format.js';
 import { resultFor, rankResults, ordinal, gradeFor, GRADE_SCALE } from '../lib/grades.js';
-import { schoolDays, buildRegister, attendanceStats } from '../lib/attendance.js';
+import { schoolDays, sessionMonths, buildRegister, attendanceStats } from '../lib/attendance.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -18,12 +18,9 @@ const REMARKS = {
 // School days from the start of the session (August) up to a date.
 function daysUpTo(school, until) {
   const holidays = holidayDates(school);
-  const end = new Date(Number(until.slice(0, 4)), Number(until.slice(5, 7)) - 1, 1);
-  const days = [];
-  for (let d = new Date(end.getMonth() >= 7 ? end.getFullYear() : end.getFullYear() - 1, 7, 1); d <= end; d.setMonth(d.getMonth() + 1)) {
-    days.push(...schoolDays(d.getFullYear(), d.getMonth() + 1, { weekends: school.weekends, holidays }));
-  }
-  return days.filter((iso) => iso <= until);
+  return sessionMonths(until)
+    .flatMap((key) => schoolDays(...key.split('-').map(Number), { weekends: school.weekends, holidays }))
+    .filter((iso) => iso <= until);
 }
 
 async function init() {

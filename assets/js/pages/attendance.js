@@ -1,7 +1,7 @@
 import { fillSelect, readParams, writeParams, toast } from '../app.js';
 import { loadAll, showLoadError, todayOf, holidayDates, classLabel, store } from '../data.js';
 import { escapeHtml, formatDate, formatMonth, formatPercent } from '../lib/format.js';
-import { schoolDays, buildRegister, attendanceStats, dayTotals, nextStatus, statusLabel } from '../lib/attendance.js';
+import { schoolDays, sessionMonths, buildRegister, attendanceStats, dayTotals, nextStatus, statusLabel } from '../lib/attendance.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -10,11 +10,7 @@ async function init() {
   const today = todayOf(school);
   const holidays = holidayDates(school);
 
-  // Session months from August up to the current month.
-  const months = [];
-  for (let d = new Date(Number(today.slice(0, 4)), 7, 1); d <= new Date(Number(today.slice(0, 4)), Number(today.slice(5, 7)) - 1, 1); d.setMonth(d.getMonth() + 1)) {
-    months.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`);
-  }
+  const months = sessionMonths(today);
   const defaults = { class: classes[0].id, month: today.slice(0, 7) };
   const state = readParams(defaults);
   fillSelect($('r-class'), classes.map((c) => ({ value: c.id, label: classLabel(c) })), state.class);
