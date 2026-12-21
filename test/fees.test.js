@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { itemsTotal, discountFor, daysLate, lateFee, voucherStatus, computeVoucher, summarize } from '../assets/js/lib/fees.js';
+import { itemsTotal, discountFor, daysLate, lateFee, lateFeeCap, voucherStatus, computeVoucher, summarize } from '../assets/js/lib/fees.js';
 
 const policy = { graceDays: 0, lateFeeFlat: 300, lateFeePerDay: 20, lateFeeCap: 1000 };
 const voucher = {
@@ -39,6 +39,19 @@ test('daysLate and lateFee follow the policy', () => {
   assert.equal(lateFee('2026-12-10', '2026-12-16', policy), 420);
   assert.equal(lateFee('2026-12-10', '2027-02-01', policy), 1000, 'capped');
   assert.equal(lateFee('2026-12-10', '2026-12-30'), 0, 'no policy, no late fee');
+});
+
+test('a policy without a late fee cap has no upper limit', () => {
+  assert.equal(lateFeeCap(policy), 1000);
+  assert.equal(lateFeeCap({ lateFeeCap: 0 }), 0);
+  const { lateFeeCap: _cap, ...noCap } = policy;
+  // JSON cannot hold Infinity, so data/school.json uses null or leaves the key out.
+  for (const open of [noCap, { ...policy, lateFeeCap: null }, { ...policy, lateFeeCap: Infinity }]) {
+    assert.equal(lateFeeCap(open), Infinity);
+    const late = computeVoucher(voucher, open, '2027-03-20');
+    assert.equal(late.lateFee, 300 + 20 * 100);
+    assert.equal(late.maxPayable, null, 'no "at most" amount to print');
+  }
 });
 
 test('voucherStatus', () => {

@@ -1,7 +1,7 @@
 import { icon, badge, toast, initSortHeaders, renderPagination, fillSelect, readParams, writeParams } from '../app.js';
 import { loadAll, showLoadError, todayOf, classLabel, store, withSavedPayments } from '../data.js';
 import { escapeHtml, formatPKR, formatDate, formatMonth, formatPercent } from '../lib/format.js';
-import { computeVoucher, summarize } from '../lib/fees.js';
+import { computeVoucher, lateFeeCap, summarize } from '../lib/fees.js';
 import { search, filterBy, sortBy, paginate } from '../lib/table.js';
 
 const $ = (id) => document.getElementById(id);
@@ -24,7 +24,7 @@ async function init() {
   fillSelect($('v-class'), classes.map((c) => ({ value: c.id, label: classLabel(c) })), state.class);
   $('v-q').value = state.q;
   $('v-status').value = state.status;
-  $('fee-policy').textContent = `Late fee: ${formatPKR(policy.lateFeeFlat)} once the due date has passed, plus ${formatPKR(policy.lateFeePerDay)} per late day, up to ${formatPKR(policy.lateFeeCap)}. Figures as of ${formatDate(today)}.`;
+  $('fee-policy').textContent = `Late fee: ${formatPKR(policy.lateFeeFlat)} once the due date has passed, plus ${formatPKR(policy.lateFeePerDay)} per late day${lateFeeCap(policy) === Infinity ? '' : `, up to ${formatPKR(policy.lateFeeCap)}`}. Figures as of ${formatDate(today)}.`;
 
   let rows = [];
   const build = () => {

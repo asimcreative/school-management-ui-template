@@ -7,6 +7,7 @@ All notable changes to this project are documented in this file. The format foll
 ### Fixed
 
 - Attendance register: the month list was empty and the register stayed blank from January to July, because the session was taken to start in August of the current calendar year. With `"today": null` in `data/school.json` (the real date) the page would have stopped working every new year. The list now starts in August of the previous year for those months.
+- Late fee without a cap: with `"lateFeeCap": null` the fee was calculated without a limit, but the fees page said "up to Rs 0" and the challan told parents the total never goes above the normal amount. Both now leave the limit out.
 
 ### Security
 
