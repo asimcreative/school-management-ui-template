@@ -1,6 +1,6 @@
 {
   "name": "school-management-ui-template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A free school management system UI template in plain HTML, CSS and JavaScript: dashboard, students, attendance register, fee vouchers with printable bank challan in PKR, exam results and report cards, timetable with clash detection, teachers. Light and dark themes, no frameworks.",
   "private": true,
   "type": "module",
