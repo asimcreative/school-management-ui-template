@@ -39,7 +39,7 @@ function copy(name, { school, voucher, student, klass, today }) {
       </tfoot>
     </table>
     <p class="words">${escapeHtml(rupeesInWords(voucher.payable))}</p>
-    <p class="muted">After the due date add ${formatPKR(policy.lateFeePerDay)} for each further day, up to ${formatPKR(voucher.maxPayable ?? voucher.payable)} in total.</p>
+    <p class="muted">After the due date add ${formatPKR(policy.lateFeePerDay)} for each further day${voucher.maxPayable === null ? '' : `, up to ${formatPKR(voucher.maxPayable)} in total`}.</p>
     ${voucher.status === 'paid' ? `<p><span class="paid-stamp">PAID ${formatDate(voucher.paidOn)}</span></p><p class="muted">Received through ${escapeHtml(voucher.paidVia || 'bank')}${voucher.lateFee ? `, including ${formatPKR(voucher.lateFee)} late fee` : ''}.</p>` : ''}
     <div class="stamp"><span>Depositor</span><span>Bank stamp and signature</span></div>
   </article>`;

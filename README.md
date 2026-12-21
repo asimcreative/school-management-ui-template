@@ -73,7 +73,7 @@ To publish on GitHub Pages, push the repository and enable Pages for the `main` 
 }
 ```
 
-The demo is frozen on `today` so fee statuses and the register look the same every day. Set it to `null` to use the real date.
+The demo is frozen on `today` so fee statuses and the register look the same every day. Set it to `null` to use the real date. Set `lateFeeCap` to `null` when the late fee has no upper limit.
 
 ### Data files
 

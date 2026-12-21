@@ -7,7 +7,7 @@ export const DEFAULT_POLICY = Object.freeze({
   graceDays: 0, // days after the due date before late fee starts
   lateFeeFlat: 0, // charged once the voucher becomes late
   lateFeePerDay: 0, // charged for every late day
-  lateFeeCap: Infinity, // the most late fee one voucher can carry
+  lateFeeCap: Infinity, // the most late fee one voucher can carry; null (for JSON) also means no cap
 });
 
 const rupees = (value) => Math.max(0, Math.round(Number(value) || 0));
@@ -30,12 +30,19 @@ export function daysLate(dueDate, onDate, graceDays = 0) {
   return Math.max(0, daysBetween(dueDate, onDate) - Math.max(0, Number(graceDays) || 0));
 }
 
+// Upper limit for the late fee of one voucher. No limit is Infinity, or null
+// in JSON, which cannot hold Infinity.
+export function lateFeeCap(policy = DEFAULT_POLICY) {
+  const cap = policy?.lateFeeCap ?? Infinity;
+  return cap === Infinity ? Infinity : rupees(cap);
+}
+
 export function lateFee(dueDate, onDate, policy = DEFAULT_POLICY) {
   const rules = { ...DEFAULT_POLICY, ...policy };
   const days = daysLate(dueDate, onDate, rules.graceDays);
   if (days === 0) return 0;
   const fee = rupees(rules.lateFeeFlat) + rupees(rules.lateFeePerDay) * days;
-  return Math.min(fee, rules.lateFeeCap === null || rules.lateFeeCap === undefined ? Infinity : rupees(rules.lateFeeCap));
+  return Math.min(fee, lateFeeCap(rules));
 }
 
 // 'paid' | 'overdue' | 'unpaid'
@@ -53,7 +60,7 @@ export function computeVoucher(voucher, policy, today) {
   const chargeDate = voucher.paidOn || today;
   const late = lateFee(voucher.dueDate, chargeDate, policy);
   const rules = { ...DEFAULT_POLICY, ...policy };
-  const maxLate = rules.lateFeeCap === Infinity ? null : rupees(rules.lateFeeCap);
+  const cap = lateFeeCap(rules);
   return {
     ...voucher,
     subtotal,
@@ -62,7 +69,7 @@ export function computeVoucher(voucher, policy, today) {
     lateFee: late,
     total: payable + late,
     payableAfterDue: payable + lateFee(voucher.dueDate, nextDay(voucher.dueDate, rules.graceDays + 1), policy),
-    maxPayable: maxLate === null ? null : payable + maxLate,
+    maxPayable: cap === Infinity ? null : payable + cap,
     status,
     daysLate: status === 'paid' && !late ? 0 : daysLate(voucher.dueDate, chargeDate, rules.graceDays),
   };
