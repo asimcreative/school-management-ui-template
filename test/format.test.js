@@ -30,6 +30,9 @@ test('parseDate reads ISO dates as local dates and rejects bad input', () => {
   assert.equal(parseDate('2026-02-30'), null);
   assert.equal(parseDate('16/12/2026'), null);
   assert.equal(parseDate(''), null);
+  assert.equal(parseDate('2026-00-10'), null);
+  assert.equal(parseDate('2026-01-00'), null);
+  assert.equal(parseDate('0026-05-01').getFullYear(), 26);
   assert.equal(toISODate(new Date(2026, 0, 5)), '2026-01-05');
 });
 
@@ -38,6 +41,8 @@ test('formatDate and formatMonth', () => {
   assert.equal(formatDate('nope'), '-');
   assert.equal(formatMonth('2026-12'), 'December 2026');
   assert.equal(formatMonth('bad'), '-');
+  assert.equal(formatMonth('2026-13'), '-');
+  assert.equal(formatMonth('2026-00'), '-');
 });
 
 test('daysBetween counts whole calendar days', () => {

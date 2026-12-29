@@ -25,8 +25,10 @@ export function parseDate(iso) {
   if (iso instanceof Date) return new Date(iso.getFullYear(), iso.getMonth(), iso.getDate());
   const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
   if (!match) return null;
-  const date = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
-  return date.getMonth() === Number(match[2]) - 1 ? date : null;
+  // setFullYear keeps years below 100 as written (new Date(26, ...) means 1926).
+  const date = new Date(2000, 0, 1);
+  date.setFullYear(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+  return date.getMonth() === Number(match[2]) - 1 && date.getDate() === Number(match[3]) ? date : null;
 }
 
 export function toISODate(date) {
@@ -45,7 +47,7 @@ export function formatDate(iso, options = { day: 'numeric', month: 'short', year
 // "2026-12" -> "December 2026"
 export function formatMonth(key) {
   const [y, m] = String(key).split('-').map(Number);
-  if (!y || !m) return '-';
+  if (!y || !m || m > 12) return '-';
   return new Intl.DateTimeFormat(LOCALE, { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 1));
 }
 
