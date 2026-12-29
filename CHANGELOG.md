@@ -4,6 +4,11 @@ All notable changes to this project are documented in this file. The format foll
 
 ## Unreleased
 
+### Fixed
+
+- `formatMonth('2026-13')` showed "January 2027" because the month rolled over; a month above 12 now gives "-", like other bad input.
+- `parseDate()` read a year below 100 (such as `0026-05-01`) as 1926; the year is now kept as written.
+
 ### Security
 
 - The local preview server (`npm start`, `scripts/serve.mjs`) served hidden files such as `/.git/config` and `/.git/HEAD`, also when the dot was hidden behind an encoded backslash (`/%5C.git%5Cconfig`). Any path with a segment that starts with a dot now gets 404. The server already listened on 127.0.0.1 only, so this was reachable from the same machine, not the network.
